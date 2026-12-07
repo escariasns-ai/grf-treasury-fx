@@ -402,6 +402,68 @@ tbody tr:hover{background:var(--surface2);}
 ::-webkit-scrollbar{width:6px;height:6px;}
 ::-webkit-scrollbar-track{background:transparent;}
 ::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px;}
+
+/* ══════════ GLASSMORPHISM DASHBOARD THEME ══════════ */
+#dashContent{position:relative;isolation:isolate;padding:20px;border-radius:26px;
+  background:
+    radial-gradient(540px 400px at 6% 4%,  rgba(99,102,241,.40), transparent 70%),
+    radial-gradient(580px 430px at 94% 12%, rgba(6,182,212,.36),  transparent 70%),
+    radial-gradient(620px 460px at 14% 42%, rgba(16,185,129,.28), transparent 70%),
+    radial-gradient(640px 480px at 90% 58%, rgba(236,72,153,.24), transparent 70%),
+    radial-gradient(620px 460px at 24% 88%, rgba(59,130,246,.32), transparent 70%),
+    radial-gradient(520px 400px at 82% 96%, rgba(168,85,247,.26), transparent 70%),
+    linear-gradient(135deg,#e6edfb 0%,#eef2ff 45%,#e4f6f4 100%);}
+#pageDashboard .chart-card,
+#pageDashboard .kpi,
+#pageDashboard .mini-stats,
+#pageDashboard .table-card,
+#pageDashboard .glass-toolbar,
+#pageDashboard .filter-row{
+  background:rgba(255,255,255,.42);
+  -webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);
+  border:1px solid rgba(255,255,255,.68);
+  box-shadow:0 8px 32px rgba(31,38,135,.12),inset 0 1px 0 rgba(255,255,255,.80);}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  #pageDashboard .chart-card,#pageDashboard .kpi,#pageDashboard .mini-stats,#pageDashboard .table-card,
+  #pageDashboard .glass-toolbar,#pageDashboard .filter-row{background:rgba(255,255,255,.88);}
+}
+#pageDashboard .chart-card{border-radius:18px;transition:transform .25s,box-shadow .25s;}
+#pageDashboard .chart-card:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(31,38,135,.18),inset 0 1px 0 rgba(255,255,255,.85);}
+#pageDashboard .kpi{border-radius:16px;}
+#pageDashboard .mini-stats,#pageDashboard .table-card{border-radius:18px;}
+#pageDashboard .ms-item{border-right-color:rgba(100,116,139,.15);}
+#pageDashboard .summary-bar{background:rgba(15,23,42,.58);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);
+  border:1px solid rgba(255,255,255,.22);border-radius:18px;box-shadow:0 10px 36px rgba(15,23,42,.25),inset 0 1px 0 rgba(255,255,255,.25);}
+#pageDashboard .table-card-hdr{background:rgba(255,255,255,.30);border-bottom-color:rgba(100,116,139,.15);}
+#pageDashboard thead tr{background:rgba(255,255,255,.22);}
+#pageDashboard th{color:#64748b;border-bottom-color:rgba(100,116,139,.2);}
+#pageDashboard td{border-bottom-color:rgba(100,116,139,.13);}
+#pageDashboard tbody tr:hover{background:rgba(255,255,255,.55);}
+#pageDashboard .dash-section-title{color:#1e293b;}
+#pageDashboard .dash-section-sub{color:#64748b;}
+#pageDashboard .chart-title{color:#1e293b;}
+#pageDashboard .chart-subtitle{color:#64748b;}
+#pageDashboard .fselect,#pageDashboard .fsearch{background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.8);border-radius:10px;}
+#pageDashboard .fselect:focus,#pageDashboard .fsearch:focus{border-color:var(--accent);background:rgba(255,255,255,.85);}
+#pageDashboard .filter-row{padding:10px 14px;border-radius:14px;}
+
+/* toolbar */
+.glass-toolbar{border-radius:18px;padding:12px 16px;margin-bottom:16px;display:flex;flex-direction:column;gap:10px;}
+.gt-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.gt-group{display:flex;align-items:center;gap:8px;}
+.gt-lbl{font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#64748b;}
+.gt-info{margin-left:auto;font-size:12px;font-weight:600;color:#475569;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.8);border-radius:999px;padding:4px 12px;}
+.seg{display:inline-flex;gap:3px;background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.75);border-radius:12px;padding:3px;}
+.seg .dash-pair-tab,.seg .seg-btn{padding:6px 14px;border-radius:9px;font-family:'IBM Plex Sans',sans-serif;font-size:12.5px;font-weight:600;cursor:pointer;border:none;background:transparent;color:#64748b;transition:all .2s;}
+.seg .dash-pair-tab.active,.seg .seg-btn.active{background:linear-gradient(135deg,#3b82f6,#6366f1);color:#fff;box-shadow:0 4px 12px rgba(79,70,229,.35);}
+.seg .dash-pair-tab:not(.active):hover,.seg .seg-btn:not(.active):hover{background:rgba(255,255,255,.7);color:#334155;}
+#pageDashboard .period-btn{background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.8);color:#475569;}
+#pageDashboard .period-btn.active{background:linear-gradient(135deg,#3b82f6,#6366f1);color:#fff;border-color:transparent;box-shadow:0 4px 12px rgba(79,70,229,.30);}
+#pageDashboard .period-btn:not(.active):hover{background:rgba(255,255,255,.8);color:#1e293b;}
+
+/* chart extras */
+.gb-tag{font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#4f46e5;background:rgba(99,102,241,.12);border:1px solid rgba(99,102,241,.25);border-radius:999px;padding:2px 9px;white-space:nowrap;}
+.chart-empty{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;color:#64748b;font-size:13px;border:1.5px dashed rgba(100,116,139,.35);border-radius:14px;background:rgba(255,255,255,.25);}
 </style>
 </head>
 <body>
@@ -439,6 +501,7 @@ tbody tr:hover{background:var(--surface2);}
 <div class="pair-tabs">
   <button class="pair-tab active" id="tabEURUSD" onclick="setPair('EURUSD')">EUR / USD</button>
   <button class="pair-tab"        id="tabUSDZAR" onclick="setPair('USDZAR')">USD / ZAR</button>
+  <button class="pair-tab"        id="tabEURZAR" onclick="setPair('EURZAR')">EUR / ZAR</button>
 </div>
 <!-- RATE BANNER -->
 <div class="rate-banner">
@@ -548,6 +611,19 @@ tbody tr:hover{background:var(--surface2);}
       </div>
       <div class="lrc-copy-hint">&#8635; Click to fetch live rate &amp; add to tracker</div>
     </div>
+    <!-- EUR/ZAR (cross of EUR/USD x USD/ZAR) -->
+    <div class="lrc-pair-box" id="lrcBoxEURZAR" onclick="copyRateToField('EURZAR')" title="Cross rate = EUR/USD x USD/ZAR. Click to copy to rate field">
+      <div class="lrc-pair-label">EUR / ZAR <span style="font-weight:400;text-transform:none;letter-spacing:0">(cross)</span></div>
+      <div class="lrc-rate-row">
+        <div class="lrc-rate" id="lrcRateEURZAR"><span class="lrc-skeleton"></span></div>
+        <div class="lrc-change flat" id="lrcChangeEURZAR"></div>
+      </div>
+      <div class="lrc-ba-row">
+        <div class="lrc-ba">Bid: <b id="lrcBidEURZAR">—</b></div>
+        <div class="lrc-ba">Ask: <b id="lrcAskEURZAR">—</b></div>
+      </div>
+      <div class="lrc-copy-hint">&#8635; Click to fetch live rate &amp; add to tracker</div>
+    </div>
     <!-- USD/ZAR -->
     <div class="lrc-pair-box" id="lrcBoxUSDZAR" onclick="copyRateToField('USDZAR')" title="Click to copy to rate field">
       <div class="lrc-pair-label">USD / ZAR</div>
@@ -620,22 +696,47 @@ tbody tr:hover{background:var(--surface2);}
   <div id="dashContent" style="display:none">
 
     <!-- ── DASHBOARD CONTROLS ── -->
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
+    <div class="glass-toolbar">
+      <div class="gt-row">
+        <!-- Pair Tabs -->
+        <div class="seg">
+          <button class="dash-pair-tab active" id="dptAll"    onclick="setDashPair('')">&#127760; All Pairs</button>
+          <button class="dash-pair-tab"        id="dptEURUSD" onclick="setDashPair('EURUSD')">EUR/USD</button>
+          <button class="dash-pair-tab"        id="dptUSDZAR" onclick="setDashPair('USDZAR')">USD/ZAR</button>
+          <button class="dash-pair-tab"        id="dptEURZAR" onclick="setDashPair('EURZAR')">EUR/ZAR</button>
+        </div>
 
-      <!-- Pair Tabs -->
-      <div style="display:flex;gap:4px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:3px;">
-        <button class="dash-pair-tab active" id="dptAll"    onclick="setDashPair('')">&#127760; All Pairs</button>
-        <button class="dash-pair-tab"        id="dptEURUSD" onclick="setDashPair('EURUSD')">EUR/USD</button>
-        <button class="dash-pair-tab"        id="dptUSDZAR" onclick="setDashPair('USDZAR')">USD/ZAR</button>
+        <!-- Bank Filter -->
+        <div class="gt-group">
+          <span class="gt-lbl">Bank</span>
+          <select class="fselect" id="dashBank" onchange="setDashBank(this.value)"><option value="">All Banks</option></select>
+        </div>
+
+        <!-- Chart grouping -->
+        <div class="gt-group">
+          <span class="gt-lbl">Group charts</span>
+          <div class="seg" id="gbSeg">
+            <button class="seg-btn active" data-gb="auto"  onclick="setGroupBy('auto',this)" title="Picks Per deal, Daily, Weekly or Monthly from the length of the period">Auto</button>
+            <button class="seg-btn"        data-gb="deal"  onclick="setGroupBy('deal',this)">Per deal</button>
+            <button class="seg-btn"        data-gb="day"   onclick="setGroupBy('day',this)">Daily</button>
+            <button class="seg-btn"        data-gb="week"  onclick="setGroupBy('week',this)">Weekly</button>
+            <button class="seg-btn"        data-gb="month" onclick="setGroupBy('month',this)">Monthly</button>
+          </div>
+        </div>
+        <span class="gt-info" id="dashFilterInfo"></span>
       </div>
 
       <!-- Period Filter -->
-      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-        <span style="font-size:12px;font-weight:600;color:var(--text3)">Period:</span>
+      <div class="gt-row">
+        <span class="gt-lbl">Period</span>
         <button class="period-btn active" onclick="setPeriod('all',this)">All Time</button>
         <button class="period-btn" onclick="setPeriod('today',this)">Today</button>
-        <button class="period-btn" onclick="setPeriod('week',this)">This Week</button>
+        <button class="period-btn" onclick="setPeriod('week',this)">Last 7 Days</button>
         <button class="period-btn" onclick="setPeriod('month',this)">This Month</button>
+        <button class="period-btn" onclick="setPeriod('30d',this)">Last 30 Days</button>
+        <button class="period-btn" onclick="setPeriod('90d',this)">Last 90 Days</button>
+        <button class="period-btn" onclick="setPeriod('6m',this)">Last 6 Months</button>
+        <button class="period-btn" onclick="setPeriod('ytd',this)">Year to Date</button>
         <button class="period-btn" onclick="setPeriod('custom',this)">Custom</button>
         <div id="customDateRow" style="display:none;align-items:center;gap:4px">
           <input type="date" id="periodFrom" class="fselect" style="padding:5px 8px;font-size:12px" onchange="applyCustomPeriod()">
@@ -665,6 +766,15 @@ tbody tr:hover{background:var(--surface2);}
       </div>
       <div class="kpi-grid" id="kpiGridUSDZAR"></div>
       <div class="mini-stats" id="miniStatsUSDZAR"></div>
+    </div>
+
+    <div id="kpiEURZAR" style="display:none">
+      <div class="dash-section-hdr" style="margin-top:8px">
+        <div class="dash-section-title" style="color:#7c3aed">EUR / ZAR</div>
+        <div class="dash-section-sub" id="kpiLabelEURZAR"></div>
+      </div>
+      <div class="kpi-grid" id="kpiGridEURZAR"></div>
+      <div class="mini-stats" id="miniStatsEURZAR"></div>
     </div>
 
     <!-- ── CHARTS ROW 1: Rate trends (pair-separated) ── -->
@@ -699,6 +809,25 @@ tbody tr:hover{background:var(--surface2);}
       <div class="chart-card">
         <div class="chart-hdr"><div><div class="chart-title">USD/ZAR — Pip Margin Per Deal</div><div class="chart-subtitle">Policy: &lt;20 great &middot; 20-25 ok &middot; 25+ push back</div></div></div>
         <div class="chart-wrap h220"><canvas id="chartPipsUSDZAR"></canvas></div>
+        <div class="pip-legend" style="margin-top:8px">
+          <div class="pl-item"><div class="pl-dot" style="background:#16a34a"></div>&lt;20 Favourable</div>
+          <div class="pl-item"><div class="pl-dot" style="background:#059669"></div>20-25 Satisfactory</div>
+          <div class="pl-item"><div class="pl-dot" style="background:#ea580c"></div>25-30 Concerning</div>
+          <div class="pl-item"><div class="pl-dot" style="background:#d97706"></div>30-35 High</div>
+          <div class="pl-item"><div class="pl-dot" style="background:#dc2626"></div>&gt;35 Red Flag</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── EUR/ZAR rate + pips (shown only when there are EUR/ZAR deals) ── -->
+    <div class="chart-grid-2" style="margin-bottom:14px" id="rowEURZAR">
+      <div class="chart-card">
+        <div class="chart-hdr"><div><div class="chart-title">EUR/ZAR Bank Rate Over Time</div><div class="chart-subtitle">Chronological &mdash; ZAR per 1 EUR</div></div></div>
+        <div class="chart-wrap h220"><canvas id="chartRateEURZAR"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-hdr"><div><div class="chart-title">EUR/ZAR &mdash; Pip Margin Per Deal</div><div class="chart-subtitle">ZAR pip scale (same bands as USD/ZAR) &middot; 25+ push back</div></div></div>
+        <div class="chart-wrap h220"><canvas id="chartPipsEURZAR"></canvas></div>
         <div class="pip-legend" style="margin-top:8px">
           <div class="pl-item"><div class="pl-dot" style="background:#16a34a"></div>&lt;20 Favourable</div>
           <div class="pl-item"><div class="pl-dot" style="background:#059669"></div>20-25 Satisfactory</div>
@@ -753,6 +882,12 @@ tbody tr:hover{background:var(--surface2);}
       </div>
     </div>
 
+    <!-- ── ZAR volume over time (USD/ZAR + EUR/ZAR) ── -->
+    <div class="chart-card" id="cardZarVol" style="margin-bottom:14px">
+      <div class="chart-hdr"><div><div class="chart-title">ZAR Volume Over Time</div><div class="chart-subtitle">ZAR bought vs sold &middot; USD/ZAR and EUR/ZAR deals combined &middot; line = net ZAR bought</div></div></div>
+      <div class="chart-wrap h240"><canvas id="chartZarVol"></canvas></div>
+    </div>
+
     <!-- ── CHART ROW 5: Best & Worst deals ── -->
     <div class="chart-grid-2" style="margin-bottom:24px">
       <div class="chart-card">
@@ -784,9 +919,9 @@ tbody tr:hover{background:var(--surface2);}
     <!-- ── FULL DEAL TABLE ── -->
     <div class="filter-row">
       <span style="font-size:12px;font-weight:600;color:#9ca3af">Filter:</span>
-      <select class="fselect" id="ftType"    onchange="renderDashTable()"><option value="">All Deal Types</option><option>SELL EUR / BUY USD</option><option>BUY EUR / SELL USD</option><option>SELL USD / BUY EUR</option><option>BUY USD / SELL EUR</option><option>SELL USD / BUY ZAR</option><option>BUY USD / SELL ZAR</option></select>
+      <select class="fselect" id="ftType"    onchange="renderDashTable()"><option value="">All Deal Types</option></select>
       <select class="fselect" id="ftVerdict" onchange="renderDashTable()"><option value="">All Verdicts</option><option value="stellar">Favourable</option><option value="ok">Satisfactory</option><option value="caution">Concerning</option><option value="warn">High Margin</option><option value="bad">Red Flag</option></select>
-      <select class="fselect" id="ftPair"    onchange="renderDashTable()"><option value="">All Pairs</option><option value="EURUSD">EUR/USD</option><option value="USDZAR">USD/ZAR</option></select>
+      <select class="fselect" id="ftPair"    onchange="renderDashTable()"><option value="">All Pairs</option><option value="EURUSD">EUR/USD</option><option value="USDZAR">USD/ZAR</option><option value="EURZAR">EUR/ZAR</option></select>
       <input class="fsearch" type="text" id="fsSearch" placeholder="Search deal no, given by..." oninput="renderDashTable()">
       <span class="filter-count" id="filterCount"></span>
     </div>
@@ -1024,9 +1159,10 @@ tbody tr:hover{background:var(--surface2);}
           </select>
         </div>
         <div class="em-fg"><label class="em-lbl">Pair</label>
-          <select class="em-fi em-fi-sel" id="em-pair">
+          <select class="em-fi em-fi-sel" id="em-pair" onchange="fillEditTypes(this.value)">
             <option value="EURUSD">EUR/USD</option>
             <option value="USDZAR">USD/ZAR</option>
+            <option value="EURZAR">EUR/ZAR</option>
           </select>
         </div>
         <div class="em-fg"><label class="em-lbl">Bank Deal Rate</label><input class="em-fi" type="number" id="em-bankRate" step="0.00001"></div>
@@ -1486,14 +1622,26 @@ var PAIR_CONFIG = {
     ccy1:'EUR',ccy2:'USD'},
   USDZAR:{label:'USD/ZAR',placeholder:'e.g. 18.4500',spread:.05,min:10,max:30,decimals:4,
     dealLabels:{SELL_USD:'SELL USD / BUY ZAR',BUY_USD:'BUY USD / SELL ZAR',SELL_ZAR:'SELL ZAR / BUY USD',BUY_ZAR:'BUY ZAR / SELL USD'},
-    ccy1:'USD',ccy2:'ZAR'}
+    ccy1:'USD',ccy2:'ZAR'},
+  EURZAR:{label:'EUR/ZAR',placeholder:'e.g. 20.5000',spread:.08,min:10,max:35,decimals:4,
+    dealLabels:{SELL_EUR:'SELL EUR / BUY ZAR',BUY_EUR:'BUY EUR / SELL ZAR',SELL_ZAR:'SELL ZAR / BUY EUR',BUY_ZAR:'BUY ZAR / SELL EUR'},
+    ccy1:'EUR',ccy2:'ZAR'}
 };
+
+/* pairs quoted in ZAR use the ZAR pip scale (1 pip = 0.01) and ZAR policy bands */
+function isZarScale(pair){ return pair === 'USDZAR' || pair === 'EURZAR'; }
+/* true when the user types the first currency (ccy1) and the second is calculated */
+function entersCcy1For(pair, t){
+  if (pair === 'USDZAR') return (t === 'SELL_USD' || t === 'BUY_USD');
+  return (t === 'SELL_EUR' || t === 'BUY_EUR');          // EURUSD and EURZAR
+}
 
 function setPair(pair) {
   currentPair=pair; liveRate=null; liveRateSide=''; rateLog=[];
-  dealType = pair==='EURUSD'?'SELL_EUR':'SELL_USD';
+  dealType = pair==='USDZAR'?'SELL_USD':'SELL_EUR';
   document.getElementById('tabEURUSD').classList.toggle('active',pair==='EURUSD');
   document.getElementById('tabUSDZAR').classList.toggle('active',pair==='USDZAR');
+  document.getElementById('tabEURZAR').classList.toggle('active',pair==='EURZAR');
   var cfg=PAIR_CONFIG[pair];
   document.getElementById('rateLabel').innerHTML=cfg.label+' Rate (FXStreet)<span id="rateBannerHint">If Selling: paste Bid rate &mdash; If Buying: paste Ask rate &mdash; then click Add Rate</span>';
   document.getElementById('trackerTitle').textContent='GRF Treasury FX \u2014 Rate Tracker ('+cfg.label+')';
@@ -1526,7 +1674,7 @@ function getLiveCardSideRate(pair, midRate) {
 }
 
 function getPipMultiplier(pair) {
-  return pair === 'USDZAR' ? 100 : 10000;
+  return isZarScale(pair) ? 100 : 10000;
 }
 
 function updateRateSideCue() {
@@ -1563,6 +1711,11 @@ function rebuildToggle(pair) {
     classes=['se','be','su','bu'];
     subs=['Enter EUR · USD calculated','Enter EUR · USD calculated','Enter USD · EUR calculated','Enter USD · EUR calculated'];
     labels=['&#9660; Sell EUR','&#9650; Buy EUR','&#9660; Sell USD','&#9650; Buy USD'];
+  } else if (pair==='EURZAR') {
+    types=['SELL_EUR','BUY_EUR','SELL_ZAR','BUY_ZAR'];
+    classes=['se','be','su','bu'];
+    subs=['Enter EUR · ZAR calculated','Enter EUR · ZAR calculated','Enter ZAR · EUR calculated','Enter ZAR · EUR calculated'];
+    labels=['&#9660; Sell EUR','&#9650; Buy EUR','&#9660; Sell ZAR','&#9650; Buy ZAR'];
   } else {
     types=['SELL_USD','BUY_USD','SELL_ZAR','BUY_ZAR'];
     classes=['se','be','su','bu'];
@@ -1675,6 +1828,7 @@ function setDealType(t) {
   ['btnSE','btnBE','btnSU','btnBU'].forEach(function(id){document.getElementById(id).classList.remove('a');});
   var map;
   if (currentPair==='EURUSD') map={SELL_EUR:'btnSE',BUY_EUR:'btnBE',SELL_USD:'btnSU',BUY_USD:'btnBU'};
+  else if (currentPair==='EURZAR') map={SELL_EUR:'btnSE',BUY_EUR:'btnBE',SELL_ZAR:'btnSU',BUY_ZAR:'btnBU'};
   else map={SELL_USD:'btnSE',BUY_USD:'btnBE',SELL_ZAR:'btnSU',BUY_ZAR:'btnBU'};
   if (map[t]) document.getElementById(map[t]).classList.add('a');
   var cfg=PAIR_CONFIG[currentPair];
@@ -1684,6 +1838,8 @@ function setDealType(t) {
   var amtCcyTxt;
   if (currentPair === 'EURUSD') {
     amtCcyTxt = (t==='SELL_EUR'||t==='BUY_EUR') ? '(EUR)' : '(USD)';
+  } else if (currentPair === 'EURZAR') {
+    amtCcyTxt = (t==='SELL_EUR'||t==='BUY_EUR') ? '(EUR)' : '(ZAR)';
   } else {
     amtCcyTxt = (t==='SELL_USD'||t==='BUY_USD') ? '(USD)' : '(ZAR)';
   }
@@ -1735,12 +1891,7 @@ function calculate() {
    * USDZAR: SELL_USD / BUY_USD → enter USD (ccy1) → entersCcy1 = true
    *         SELL_ZAR / BUY_ZAR → enter ZAR (ccy2) → entersCcy1 = false
    */
-  var entersCcy1;
-  if (currentPair === 'EURUSD') {
-    entersCcy1 = (dealType === 'SELL_EUR' || dealType === 'BUY_EUR');
-  } else {
-    entersCcy1 = (dealType === 'SELL_USD' || dealType === 'BUY_USD');
-  }
+  var entersCcy1 = entersCcy1For(currentPair, dealType);
 
   var amtCcy1, amtCcy2;
   if (entersCcy1) {
@@ -1761,7 +1912,14 @@ function calculate() {
 
   /* Labels per deal type */
   var giveLabel, getLabel, youGive, youGet;
-  if (dealType === 'SELL_EUR') {
+  if (currentPair === 'EURZAR') {
+    var xc = dealType.split('_')[1], yc = (xc === 'EUR') ? 'ZAR' : 'EUR';
+    var sellz = isSellDealType(dealType);
+    var ax = (xc === 'EUR') ? amtCcy1 : amtCcy2, ay = (xc === 'EUR') ? amtCcy2 : amtCcy1;
+    giveLabel = xc + ' Amount (You ' + (sellz ? 'Sell' : 'Need') + ')';
+    getLabel  = yc + ' Amount (You ' + (sellz ? 'Receive' : 'Pay') + ')';
+    youGive = fmtN(ax.toFixed(2)) + ' ' + xc; youGet = fmtN(ay.toFixed(2)) + ' ' + yc;
+  } else if (dealType === 'SELL_EUR') {
     giveLabel = 'EUR Amount (You Sell)';  getLabel = 'USD Amount (You Receive)';
     youGive = fmtN(amtCcy1.toFixed(0))+' EUR'; youGet = fmtN(amtCcy2.toFixed(2))+' USD';
   } else if (dealType === 'BUY_EUR') {
@@ -1792,7 +1950,7 @@ function calculate() {
   var dLbl = (PAIR_CONFIG[currentPair].dealLabels[dealType] || dealType);
 
   // Different pip thresholds per pair
-  var isZAR = (currentPair === 'USDZAR');
+  var isZAR = isZarScale(currentPair);
   // EUR/USD:  <5 stellar | 5-7 ok | 7-8 caution | 8-9 warn | >9 bad
   // USD/ZAR: <20 stellar | 20-25 ok | 25-30 caution | 30-35 warn | >35 bad
   var t1 = isZAR ? 20 : 5;
@@ -1844,7 +2002,15 @@ function calculate() {
 
   /* Comparison vs market Bid/Ask — always on the received/calculated side */
   var mktAmt, bankAmt, diffAmt, diffCcy, mktTxt;
-  if (dealType === 'SELL_EUR') {
+  if (currentPair === 'EURZAR') {
+    var eurDeal = (dealType === 'SELL_EUR' || dealType === 'BUY_EUR');
+    var sellEZ  = isSellDealType(dealType);
+    mktAmt  = eurDeal ? amtCcy1 * refRate : amtCcy2 / refRate;
+    bankAmt = eurDeal ? amtCcy2 : amtCcy1;
+    diffAmt = sellEZ ? bankAmt - mktAmt : mktAmt - bankAmt;
+    diffCcy = eurDeal ? 'ZAR' : 'EUR';
+    mktTxt  = fmtN(mktAmt.toFixed(2)) + ' ' + diffCcy + ' (at ' + (sellEZ ? 'Bid' : 'Ask') + ')';
+  } else if (dealType === 'SELL_EUR') {
     // gave EUR, received USD. Compare USD received vs USD at market bid
     mktAmt = amtCcy1 * refRate; bankAmt = amtCcy2; diffAmt = bankAmt - mktAmt; diffCcy = 'USD';
     mktTxt = fmtN(mktAmt.toFixed(2)) + ' USD (at Bid)';
@@ -1888,7 +2054,11 @@ function calculate() {
 
   /* Amount in words — the calculated/received amount */
   var wordsAmt, wordsCcy;
-  if (dealType === 'SELL_EUR') { wordsAmt = amtCcy2; wordsCcy = 'USD'; }
+  if (currentPair === 'EURZAR') {
+    var ezEur = (dealType === 'SELL_EUR' || dealType === 'BUY_EUR');
+    wordsAmt = ezEur ? amtCcy2 : amtCcy1; wordsCcy = ezEur ? 'ZAR' : 'EUR';
+  }
+  else if (dealType === 'SELL_EUR') { wordsAmt = amtCcy2; wordsCcy = 'USD'; }
   else if (dealType === 'BUY_EUR')  { wordsAmt = amtCcy2; wordsCcy = 'USD'; }
   else if (dealType === 'SELL_USD' && currentPair === 'EURUSD') { wordsAmt = amtCcy1; wordsCcy = 'EUR'; }
   else if (dealType === 'BUY_USD'  && currentPair === 'EURUSD') { wordsAmt = amtCcy1; wordsCcy = 'EUR'; }
@@ -1932,8 +2102,8 @@ function updateAmtWords() {
   var raw=parseFloat(document.getElementById('amount').value);
   var cfg=PAIR_CONFIG[currentPair];
   var wccy;
-  if (currentPair === 'EURUSD') {
-    wccy = (dealType==='SELL_EUR'||dealType==='BUY_EUR') ? 'EUR' : 'USD';
+  if (currentPair === 'EURUSD' || currentPair === 'EURZAR') {
+    wccy = (dealType==='SELL_EUR'||dealType==='BUY_EUR') ? 'EUR' : (currentPair === 'EURZAR' ? 'ZAR' : 'USD');
   } else {
     wccy = (dealType==='SELL_USD'||dealType==='BUY_USD') ? 'USD' : 'ZAR';
   }
@@ -1967,15 +2137,6 @@ function buildEmailHtml(p) {
   var isSell    = p.typeLabel.toLowerCase().indexOf('sell') >= 0;
   var typeColor = isSell ? '#b91c1c' : '#15803d';
   var typeIcon  = isSell ? '&#9660;' : '&#9650;';
-
-  var verdictMap = {
-    stellar:{ bg:'#f0fdf4', bd:'#86efac', txt:'#15803d', icon:'&#9989;',  label:'Favourable'   },
-    ok:     { bg:'#eff6ff', bd:'#bfdbfe', txt:'#1d4ed8', icon:'&#9989;',  label:'Satisfactory' },
-    caution:{ bg:'#fff7ed', bd:'#fed7aa', txt:'#c2410c', icon:'&#9888;',  label:'Concerning'   },
-    warn:   { bg:'#fffbeb', bd:'#fde68a', txt:'#92400e', icon:'&#9888;',  label:'High Margin'  },
-    bad:    { bg:'#fef2f2', bd:'#fca5a5', txt:'#b91c1c', icon:'&#10006;', label:'Red Flag'     }
-  };
-  var v = verdictMap[p.pipCls] || verdictMap.ok;
 
   function tr(label, val) {
     return '<tr>'
@@ -2040,17 +2201,7 @@ function buildEmailHtml(p) {
     + trAmt(p.ccy2 + ' Amount', p.amtCcy2, p.amtCcy2Num, p.ccy2)
     + tr('Value Date',           p.fmtDate)
     + tr('Bank',                 p.bankName)
-    + tr('Given By',             p.givenBy)
     + '</table>'
-
-    /* Verdict */
-    + '<table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:6px"><tr>'
-    + '<td style="padding:5px 8px;background:' + v.bg + ';border:1px solid ' + v.bd + ';'
-      + 'border-radius:3px;font-size:12px;color:' + v.txt + '">'
-      + v.icon + '&nbsp;<b>' + v.label + '</b>'
-      + '<span style="font-weight:400;font-size:11px;margin-left:6px">'
-        + '( As per GRF Treasury Policy Assessment )</span>'
-    + '</td></tr></table>'
 
     /* 20-min notice */
     + '<table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:10px"><tr>'
@@ -2286,12 +2437,7 @@ function confirmDeal() {
   var pipMult   = getPipMultiplier(currentPair);
 
   // Mirror calculate() — same entersCcy1 logic
-  var entersCcy1;
-  if (currentPair === 'EURUSD') {
-    entersCcy1 = (dealType === 'SELL_EUR' || dealType === 'BUY_EUR');
-  } else {
-    entersCcy1 = (dealType === 'SELL_USD' || dealType === 'BUY_USD');
-  }
+  var entersCcy1 = entersCcy1For(currentPair, dealType);
   var amtCcy1, amtCcy2;
   if (entersCcy1) {
     amtCcy1 = inputAmt;
@@ -2309,7 +2455,11 @@ function confirmDeal() {
 
   // Words on the received/calculated amount (mirrors calculate() logic)
   var wordsAmt, wordsCcy;
-  if (dealType === 'SELL_EUR' || dealType === 'BUY_EUR') { wordsAmt = amtCcy2; wordsCcy = 'USD'; }
+  if (currentPair === 'EURZAR') {
+    var ezEur2 = (dealType === 'SELL_EUR' || dealType === 'BUY_EUR');
+    wordsAmt = ezEur2 ? amtCcy2 : amtCcy1; wordsCcy = ezEur2 ? 'ZAR' : 'EUR';
+  }
+  else if (dealType === 'SELL_EUR' || dealType === 'BUY_EUR') { wordsAmt = amtCcy2; wordsCcy = 'USD'; }
   else if (dealType === 'SELL_USD' && currentPair === 'EURUSD') { wordsAmt = amtCcy1; wordsCcy = 'EUR'; }
   else if (dealType === 'BUY_USD'  && currentPair === 'EURUSD') { wordsAmt = amtCcy1; wordsCcy = 'EUR'; }
   else if (dealType === 'SELL_USD' && currentPair === 'USDZAR') { wordsAmt = amtCcy2; wordsCcy = 'ZAR'; }
@@ -2338,18 +2488,13 @@ function confirmDeal() {
     refLbl:      refLblCD,
     margDiff:    margDiff,
     pipsVal:     pipsVal,
-    pipCls:      (parseFloat(pipsVal)<5?'stellar':parseFloat(pipsVal)<=7?'ok':parseFloat(pipsVal)<=8?'caution':parseFloat(pipsVal)<=9?'warn':'bad'),
+    pipCls:      pipClsForPair(parseFloat(pipsVal), currentPair),
     dealNo:      dealNo,
     fmtDate:     fmtDate,
     givenBy:     givenBy,
     bankName:    bankName||'—',
     amtInWords:  amtInWords
   };
-  // Adjust pipCls for ZAR
-  if (currentPair==='USDZAR') {
-    var pv2=parseFloat(pipsVal);
-    emailParams.pipCls = pv2<20?'stellar':pv2<=25?'ok':pv2<=30?'caution':pv2<=35?'warn':'bad';
-  }
   var body = buildEmailHtml(emailParams);
   document.getElementById('emailSubject').textContent=subject;
   document.getElementById('emailBody').innerHTML=body;
@@ -2357,10 +2502,7 @@ function confirmDeal() {
   document.getElementById('emailPanel').scrollIntoView({behavior:'smooth'});
 
   var p2       = parseFloat(pipsVal);
-  var isZARcd  = (currentPair === 'USDZAR');
-  var pipCls   = isZARcd
-    ? (p2<20?'stellar':p2<=25?'ok':p2<=30?'caution':p2<=35?'warn':'bad')
-    : (p2<5?'stellar':p2<=7?'ok':p2<=8?'caution':p2<=9?'warn':'bad');
+  var pipCls   = pipClsForPair(p2, currentPair);
   var record  = {
     id:Date.now(), datetime:now.toISOString(), date:todayStr, time:timeStr,
     pair:currentPair, type:dealType, typeLabel:typeLabel,
@@ -2525,8 +2667,8 @@ function openEditModal(id) {
   var d=dealHistory.find(function(x){return x.id===id;});
   if (!d) return;
   document.getElementById('em-id').value=id;
-  document.getElementById('em-type').value=d.type||'SELL_EUR';
   document.getElementById('em-pair').value=d.pair||'EURUSD';
+  fillEditTypes(d.pair||'EURUSD', d.type||'SELL_EUR');
   document.getElementById('em-bankRate').value=d.bankRate||'';
   document.getElementById('em-spotRate').value=d.spotRate||'';
   document.getElementById('em-amtCcy1').value=d.amtCcy1||'';
@@ -2551,6 +2693,14 @@ function openEditModal(id) {
   document.getElementById('em-givenBy').value=d.givenBy||'';
   document.getElementById('editModal').classList.add('open');
   document.body.style.overflow='hidden';
+}
+
+function fillEditTypes(pair, selected) {
+  var cfg = PAIR_CONFIG[pair] || PAIR_CONFIG.EURUSD, sel = document.getElementById('em-type');
+  var cur = selected || sel.value;
+  sel.innerHTML = Object.keys(cfg.dealLabels).map(function(k){ return '<option value="' + k + '">' + cfg.dealLabels[k] + '</option>'; }).join('');
+  var c2 = String(cur).replace(/_ZAR$/, '');                 // legacy values such as SELL_USD_ZAR
+  if (cfg.dealLabels[cur]) sel.value = cur; else if (cfg.dealLabels[c2]) sel.value = c2;
 }
 
 function closeEditModal() {
@@ -2587,9 +2737,10 @@ function saveEdit() {
   var dealLabels=cfg.dealLabels||PAIR_CONFIG.EURUSD.dealLabels;
   var typeLabel=dealLabels[type]||type;
   // Amount in words
-  var isGivingCcy1=(type==='SELL_EUR'||type==='BUY_USD'||type==='SELL_USD'||type==='BUY_ZAR');
-  var getCcy=isGivingCcy1?cfg.ccy2:cfg.ccy1;
-  var getAmt=isGivingCcy1?amtCcy2:amtCcy1;
+  var ent1=entersCcy1For(pair,type);                       // words on the calculated / received amount
+  var getCcy=ent1?cfg.ccy2:cfg.ccy1;
+  var getAmt=ent1?amtCcy2:amtCcy1;
+  var pipCls=pipClsForPair(parseFloat(pipsVal),pair);
   var amtWords=numberToWords(getAmt,getCcy);
   // Update record
   dealHistory[idx]=Object.assign({},d,{
@@ -2612,13 +2763,15 @@ var dashPairFilter   = '';   // '' | 'EURUSD' | 'USDZAR'
 var dashPeriodFilter = 'all'; // 'all'|'today'|'week'|'month'|'custom'
 var dashDateFrom     = null;
 var dashDateTo       = null;
+var dashBankFilter   = '';     // '' | bank id
+var dashGroupBy      = 'auto'; // 'auto'|'deal'|'day'|'week'|'month'
 
 function setDashPair(pair) {
   dashPairFilter = pair;
-  ['dptAll','dptEURUSD','dptUSDZAR'].forEach(function(id){
+  ['dptAll','dptEURUSD','dptUSDZAR','dptEURZAR'].forEach(function(id){
     document.getElementById(id).classList.remove('active');
   });
-  var map = {'':'dptAll','EURUSD':'dptEURUSD','USDZAR':'dptUSDZAR'};
+  var map = {'':'dptAll','EURUSD':'dptEURUSD','USDZAR':'dptUSDZAR','EURZAR':'dptEURZAR'};
   document.getElementById(map[pair]).classList.add('active');
   buildAll();
 }
@@ -2630,6 +2783,27 @@ function setPeriod(p, btn) {
   var cdr = document.getElementById('customDateRow');
   cdr.style.display = (p === 'custom') ? 'flex' : 'none';
   if (p !== 'custom') buildAll();
+}
+
+function setDashBank(v) { dashBankFilter = v || ''; buildAll(); }
+
+function setGroupBy(g, btn) {
+  dashGroupBy = g;
+  document.querySelectorAll('#gbSeg .seg-btn').forEach(function(b){ b.classList.remove('active'); });
+  if (btn) btn.classList.add('active');
+  buildAll();
+}
+
+function populateDashBank() {
+  var sel = document.getElementById('dashBank'); if (!sel) return;
+  var ids = {};
+  dealHistory.forEach(function(d){ if (d.bank) ids[d.bank] = 1; });
+  var html = '<option value="">All Banks</option>' + Object.keys(ids).sort().map(function(id){
+    var b = getBankById(id), nm = (b && (b.name || b.id)) || id;
+    return '<option value="' + String(id).replace(/"/g,'&quot;') + '">' + nm + '</option>';
+  }).join('');
+  sel.innerHTML = html;
+  if (dashBankFilter && ids[dashBankFilter]) sel.value = dashBankFilter; else dashBankFilter = '';
 }
 
 function applyCustomPeriod() {
@@ -2644,8 +2818,20 @@ function getFilteredDeals() {
   return dealHistory.filter(function(d) {
     // Pair filter
     if (dashPairFilter && (d.pair||'EURUSD') !== dashPairFilter) return false;
+    // Bank filter
+    if (dashBankFilter && (d.bank || '') !== dashBankFilter) return false;
     // Period filter
-    if (dashPeriodFilter === 'today') {
+    if (dashPeriodFilter === '30d' || dashPeriodFilter === '90d' || dashPeriodFilter === '6m' || dashPeriodFilter === 'ytd') {
+      var ddp = parseDate(d.date);
+      if (!ddp || isNaN(ddp.getTime())) return false;
+      var start = new Date(now);
+      if (dashPeriodFilter === '30d') start.setDate(start.getDate() - 30);
+      else if (dashPeriodFilter === '90d') start.setDate(start.getDate() - 90);
+      else if (dashPeriodFilter === '6m') start.setMonth(start.getMonth() - 6);
+      else start = new Date(now.getFullYear(), 0, 1);
+      start.setHours(0,0,0,0);
+      if (ddp < start) return false;
+    } else if (dashPeriodFilter === 'today') {
       if ((d.date||'') !== today) return false;
     } else if (dashPeriodFilter === 'week') {
       var dd = parseDate(d.date);
@@ -2689,16 +2875,32 @@ function renderDashboard() {
   }
   document.getElementById('dashNoData').style.display = 'none';
   document.getElementById('dashContent').style.display = 'block';
+  populateTypeFilter();
+  populateDashBank();
   buildAll();
 }
 
 function buildAll() {
   var deals = getFilteredDeals();
+  var info = document.getElementById('dashFilterInfo');
   if (!deals.length) {
     document.getElementById('summaryBar').innerHTML = '<div class="sb-item"><div class="sb-label">No deals</div><div class="sb-val">0</div></div>';
     Object.values(charts).forEach(function(c){ c.destroy(); });
     charts = {};
+    document.getElementById('kpiEURUSD').style.display = 'none';
+    document.getElementById('kpiUSDZAR').style.display = 'none';
+    document.getElementById('kpiEURZAR').style.display = 'none';
+    DASH_CANVASES.forEach(function(id){ setEmpty(id, true, 'No deals match the selected filters'); });
+    document.getElementById('tblBestBody').innerHTML = '';
+    document.getElementById('tblWorstBody').innerHTML = '';
+    if (info) info.textContent = '0 deals in selection';
+    renderDashTable();
     return;
+  }
+  DASH_CANVASES.forEach(function(id){ setEmpty(id, false); });
+  if (info) {
+    var gr = resolveGroupBy(deals);
+    info.textContent = deals.length + ' deals · charts: ' + GB_NAME[gr] + (dashGroupBy === 'auto' ? ' (auto)' : '');
   }
   buildSummaryBar(deals);
   buildKPIsByCcy(deals);
@@ -2710,7 +2912,7 @@ function buildAll() {
 function fmtK(n){if(n>=1e6)return(n/1e6).toFixed(2)+'M';if(n>=1e3)return(n/1e3).toFixed(1)+'K';return(+n).toFixed(0);}
 
 function pipClsForPair(p, pair) {
-  if ((pair||'EURUSD')==='USDZAR') return p<20?'stellar':p<=25?'ok':p<=30?'caution':p<=35?'warn':'bad';
+  if (isZarScale(pair||'EURUSD')) return p<20?'stellar':p<=25?'ok':p<=30?'caution':p<=35?'warn':'bad';
   return p<5?'stellar':p<=7?'ok':p<=8?'caution':p<=9?'warn':'bad';
 }
 
@@ -2729,17 +2931,19 @@ function clsToV(c){return{stellar:'Favourable',ok:'Satisfactory',caution:'Concer
 function buildSummaryBar(deals) {
   var eu = deals.filter(function(d){return (d.pair||'EURUSD')==='EURUSD';});
   var za = deals.filter(function(d){return (d.pair||'EURUSD')==='USDZAR';});
+  var ez = deals.filter(function(d){return (d.pair||'EURUSD')==='EURZAR';});
   var pips = deals.map(function(d){return parseFloat(d.pips)||0;});
   var avgP = pips.length ? (pips.reduce(function(a,b){return a+b;},0)/pips.length).toFixed(2) : '0';
-  var dates = deals.map(function(d){return d.date||'';}).filter(Boolean).sort();
+  var dates = deals.map(function(d){return d.date||'';}).filter(Boolean).sort(function(a,b){return parseDate(a)-parseDate(b);});
   var range = dates.length ? dates[0]+' — '+dates[dates.length-1] : '';
-  var eurVol = eu.reduce(function(s,d){return s+(parseFloat(d.amtCcy1)||0);},0);
-  var zarVol = za.reduce(function(s,d){return s+(parseFloat(d.amtCcy2)||0);},0);
+  var eurVol = eu.concat(ez).reduce(function(s,d){return s+(parseFloat(d.amtCcy1)||0);},0);
+  var zarVol = za.concat(ez).reduce(function(s,d){return s+(parseFloat(d.amtCcy2)||0);},0);
   document.getElementById('summaryBar').innerHTML =
     sb2('Total Deals',deals.length)+div2()+
     sb2('EUR/USD',eu.length+' deals')+div2()+
     sb2('EUR Volume',fmtK(eurVol))+div2()+
     sb2('USD/ZAR',za.length+' deals')+div2()+
+    (ez.length ? sb2('EUR/ZAR',ez.length+' deals')+div2() : '')+
     sb2('ZAR Volume',fmtK(zarVol))+div2()+
     sb2('Avg Pip',avgP)+div2()+
     sb2('Banks',Object.keys(deals.reduce(function(m,d){if(d.bank)m[d.bank]=1;return m;},{})).length+' active')+div2()+
@@ -2754,6 +2958,10 @@ function buildKPIsByCcy(deals) {
   // Show/hide pair blocks based on filter
   var showEU = (!dashPairFilter || dashPairFilter==='EURUSD') && eu.length > 0;
   var showZA = (!dashPairFilter || dashPairFilter==='USDZAR') && za.length > 0;
+  var ez = deals.filter(function(d){return (d.pair||'EURUSD')==='EURZAR';});
+  var showEZ = (!dashPairFilter || dashPairFilter==='EURZAR') && ez.length > 0;
+  document.getElementById('kpiEURZAR').style.display = showEZ ? 'block' : 'none';
+  if (showEZ) buildPairKPIs(ez,'EURZAR','kpiGridEURZAR','miniStatsEURZAR','kpiLabelEURZAR');
   document.getElementById('kpiEURUSD').style.display = showEU ? 'block' : 'none';
   document.getElementById('kpiUSDZAR').style.display = showZA ? 'block' : 'none';
   if (showEU) buildPairKPIs(eu,'EURUSD','kpiGridEURUSD','miniStatsEURUSD','kpiLabelEURUSD');
@@ -2762,7 +2970,7 @@ function buildKPIsByCcy(deals) {
 
 function buildPairKPIs(deals, pair, gridId, statsId, labelId) {
   var n = deals.length;
-  var isZAR = pair==='USDZAR';
+  var isZAR = isZarScale(pair);
   var pips = deals.map(function(d){return parseFloat(d.pips)||0;});
   var avgP = (pips.reduce(function(a,b){return a+b;},0)/n).toFixed(2);
   var minP = Math.min.apply(null,pips).toFixed(2);
@@ -2772,12 +2980,12 @@ function buildPairKPIs(deals, pair, gridId, statsId, labelId) {
   var abv=deals.filter(function(d){var c=pipClsForPair(parseFloat(d.pips),pair);return c==='caution'||c==='warn'||c==='bad';}).length;
   var vol1=deals.reduce(function(s,d){return s+(parseFloat(d.amtCcy1)||0);},0);
   var vol2=deals.reduce(function(s,d){return s+(parseFloat(d.amtCcy2)||0);},0);
-  var ccy1=isZAR?'USD':'EUR'; var ccy2=isZAR?'ZAR':'USD';
+  var ccy1=PAIR_CONFIG[pair].ccy1; var ccy2=PAIR_CONFIG[pair].ccy2;
   var t1=isZAR?20:5; var t2=isZAR?25:7;
-  var dates = deals.map(function(d){return d.date||'';}).filter(Boolean).sort();
+  var dates = deals.map(function(d){return d.date||'';}).filter(Boolean).sort(function(a,b){return parseDate(a)-parseDate(b);});
   if (labelId) document.getElementById(labelId).textContent = dates.length ? dates[0]+' — '+dates[dates.length-1] : '';
   var ks = [
-    {l:'Deals',v:n,c:'kblue',s:pair==='EURUSD'?'EUR/USD pair':'USD/ZAR pair'},
+    {l:'Deals',v:n,c:'kblue',s:PAIR_CONFIG[pair].label+' pair'},
     {l:'Avg Pip Margin',v:avgP,c:'kteal',s:'bank commission avg'},
     {l:'Best Rate (pips)',v:minP,c:'kgreen',s:'lowest margin — best deal'},
     {l:'Worst Rate (pips)',v:maxP,c:'kred',s:'highest margin — worst deal'},
@@ -2799,261 +3007,399 @@ function buildPairKPIs(deals, pair, gridId, statsId, labelId) {
   }).join('');
 }
 
-function buildDashCharts(deals) {
-  Object.values(charts).forEach(function(c){c.destroy();}); charts={};
-  var eu = deals.filter(function(d){return (d.pair||'EURUSD')==='EURUSD';}).slice().reverse();
-  var za = deals.filter(function(d){return (d.pair||'EURUSD')==='USDZAR';}).slice().reverse();
-  var all = deals.slice().reverse();
-  var TK = {font:{family:"'IBM Plex Mono'",size:10},color:'#9ca3af'};
-  var TKLABEL = {font:{family:"'IBM Plex Mono'",size:11},color:'#9ca3af'};
-  var GR = {color:'#f3f4f6'};
-  var LEG = {display:true,position:'bottom',labels:{font:{family:"'IBM Plex Sans'",size:11},color:'#6b7280',padding:8,boxWidth:10}};
+/* ═══ GRANULARITY HELPERS (Daily / Weekly / Monthly grouping) ═══ */
+var GB_NAME  = {deal:'Per deal', day:'Daily', week:'Weekly', month:'Monthly'};
+var GB_TAG   = {deal:'Per deal', day:'Daily avg', week:'Weekly avg', month:'Monthly avg'};
+var MON_ABBR = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var MON_FULL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+var dashGroupResolved = 'deal';
 
-  function makeScales(xticks, ytitle) {
-    return {
-      x:{ ticks:Object.assign({},TK,{maxTicksLimit:10}), grid:GR },
-      y:{ ticks:TK, grid:GR, title:ytitle?{display:true,text:ytitle,color:'#9ca3af',font:{size:10}}:undefined }
-    };
+function p2(n){ return n < 10 ? '0' + n : '' + n; }
+function nn(x){ return x !== null && x !== undefined && !isNaN(x); }
+function dealDT(d){ var dt = parseDate(d.date); return (dt && !isNaN(dt.getTime())) ? dt : null; }
+function avgOf(arr){ var a = arr.filter(nn); return a.length ? a.reduce(function(s,x){return s+x;},0) / a.length : null; }
+function rgbaOf(hex, a){
+  var h = hex.replace('#','');
+  return 'rgba(' + parseInt(h.substr(0,2),16) + ',' + parseInt(h.substr(2,2),16) + ',' + parseInt(h.substr(4,2),16) + ',' + a + ')';
+}
+
+function resolveGroupBy(deals){
+  if (dashGroupBy !== 'auto') return dashGroupBy;
+  var ts = deals.map(dealDT).filter(Boolean).map(function(t){return t.getTime();});
+  if (!ts.length || deals.length <= 40) return 'deal';
+  var span = (Math.max.apply(null, ts) - Math.min.apply(null, ts)) / 86400000;
+  if (span <= 45)  return 'day';
+  if (span <= 270) return 'week';
+  return 'month';
+}
+
+function bucketKeyOf(dt, g){
+  var y = dt.getUTCFullYear(), m = dt.getUTCMonth(), dd = dt.getUTCDate();
+  if (g === 'month') return y + '-' + p2(m+1);
+  if (g === 'week'){
+    var x = new Date(Date.UTC(y, m, dd));
+    x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7));   // Monday of that week
+    return x.getUTCFullYear() + '-' + p2(x.getUTCMonth()+1) + '-' + p2(x.getUTCDate());
   }
+  return y + '-' + p2(m+1) + '-' + p2(dd);
+}
+function labelOfKey(key, g, multiYear){
+  var pr = key.split('-'), y = +pr[0], m = +pr[1]-1, dd = pr[2] ? +pr[2] : 1, yy = String(y).slice(2);
+  if (g === 'month') return MON_ABBR[m] + ' ' + yy;
+  return p2(dd) + ' ' + MON_ABBR[m] + (multiYear ? ' ' + yy : '');
+}
+function titleOfKey(key, g){
+  var pr = key.split('-'), y = +pr[0], m = +pr[1]-1, dd = pr[2] ? +pr[2] : 1;
+  if (g === 'month') return MON_FULL[m] + ' ' + y;
+  if (g === 'week')  return 'Week of ' + p2(dd) + ' ' + MON_ABBR[m] + ' ' + y;
+  return p2(dd) + ' ' + MON_ABBR[m] + ' ' + y;
+}
 
-  // Date label formatter — show dd/Mon not just year
-  function dlbl(d) {
-    var dt = parseDate(d.date);
-    if (!dt) return d.date||'';
-    return dt.toLocaleDateString('en-GB',{day:'2-digit',month:'short'});
-  }
-
-  // ── Chart 1: EUR/USD Rate + Spot Rate ──
-  if (eu.length) {
-    var euLbls  = eu.map(dlbl);
-    var euRates = eu.map(function(d){return parseFloat(d.bankRate)||null;});
-    var euSpots = eu.map(function(d){return parseFloat(d.spotRate)||null;});
-    var hasSpot = euSpots.some(function(s){return s!==null;});
-    var euDatasets = [{
-      label:'Bank Deal Rate',data:euRates,borderColor:'#3b82f6',
-      backgroundColor:'rgba(59,130,246,.06)',tension:.3,pointRadius:4,
-      pointBackgroundColor:'#3b82f6',fill:true,borderWidth:2
-    }];
-    if(hasSpot) euDatasets.push({
-      label:'Market Spot (Bid/Ask)',data:euSpots,borderColor:'#f59e0b',
-      backgroundColor:'transparent',tension:.3,pointRadius:3,
-      pointBackgroundColor:'#f59e0b',fill:false,borderWidth:1.5,
-      borderDash:[5,3]
-    });
-    charts.rateEU = new Chart(document.getElementById('chartRateEURUSD'),{
-      type:'line',
-      data:{labels:euLbls,datasets:euDatasets},
-      options:{responsive:true,maintainAspectRatio:false,
-        plugins:{legend:{display:true,position:'top',
-          labels:{font:{family:"'IBM Plex Sans'",size:11},color:'#6b7280',padding:8,boxWidth:10}}},
-        scales:makeScales(true,'Rate')}
-    });
-  }
-
-  // ── Chart 2: USD/ZAR Rate + Spot Rate ──
-  if (za.length) {
-    var zaLbls  = za.map(dlbl);
-    var zaRates = za.map(function(d){return parseFloat(d.bankRate)||null;});
-    var zaSpots = za.map(function(d){return parseFloat(d.spotRate)||null;});
-    var hasZASpot = zaSpots.some(function(s){return s!==null;});
-    var zaDatasets = [{
-      label:'Bank Deal Rate',data:zaRates,borderColor:'#0d9488',
-      backgroundColor:'rgba(13,148,136,.06)',tension:.3,pointRadius:4,
-      pointBackgroundColor:'#0d9488',fill:true,borderWidth:2
-    }];
-    if(hasZASpot) zaDatasets.push({
-      label:'Market Spot (Bid/Ask)',data:zaSpots,borderColor:'#f59e0b',
-      backgroundColor:'transparent',tension:.3,pointRadius:3,
-      pointBackgroundColor:'#f59e0b',fill:false,borderWidth:1.5,
-      borderDash:[5,3]
-    });
-    charts.rateZA = new Chart(document.getElementById('chartRateUSDZAR'),{
-      type:'line',
-      data:{labels:zaLbls,datasets:zaDatasets},
-      options:{responsive:true,maintainAspectRatio:false,
-        plugins:{legend:{display:true,position:'top',
-          labels:{font:{family:"'IBM Plex Sans'",size:11},color:'#6b7280',padding:8,boxWidth:10}}},
-        scales:makeScales(true,'Rate')}
-    });
-  }
-
-  // ── Chart 3: EUR/USD Pips ──
-  if (eu.length) {
-    var euPips = eu.map(function(d){return parseFloat(d.pips)||0;});
-    charts.pipsEU = new Chart(document.getElementById('chartPipsEURUSD'),{
-      type:'bar',
-      data:{labels:eu.map(dlbl),datasets:[{data:euPips,backgroundColor:euPips.map(function(p){return pipColorD(p,'EURUSD',.8);}),borderRadius:3}]},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
-        scales:{x:{ticks:Object.assign({},TK,{maxTicksLimit:10}),grid:GR},y:{ticks:TK,grid:GR,title:{display:true,text:'Pips',color:'#9ca3af',font:{size:10}}}}}
-    });
-  }
-
-  // ── Chart 4: USD/ZAR Pips ──
-  if (za.length) {
-    var zaPips = za.map(function(d){return parseFloat(d.pips)||0;});
-    charts.pipsZA = new Chart(document.getElementById('chartPipsUSDZAR'),{
-      type:'bar',
-      data:{labels:za.map(dlbl),datasets:[{data:zaPips,backgroundColor:zaPips.map(function(p){return pipColorD(p,'USDZAR',.8);}),borderRadius:3}]},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
-        scales:{x:{ticks:Object.assign({},TK,{maxTicksLimit:10}),grid:GR},y:{ticks:TK,grid:GR,title:{display:true,text:'Pips',color:'#9ca3af',font:{size:10}}}}}
-    });
-  }
-
-  // ── Chart 5: Deals by Given By (bar) ──
-  var gMap={},gPips={};
-  deals.forEach(function(d){var g=d.givenBy||'Unknown';gMap[g]=(gMap[g]||0)+1;if(!gPips[g])gPips[g]=[];gPips[g].push(parseFloat(d.pips)||0);});
-  var gNames=Object.keys(gMap);
-  charts.givenBy = new Chart(document.getElementById('chartGivenBy'),{
-    type:'bar',
-    data:{labels:gNames,datasets:[{label:'Deals',data:gNames.map(function(g){return gMap[g];}),backgroundColor:'rgba(59,130,246,.7)',borderRadius:4}]},
-    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:TK,grid:GR},y:{ticks:TK,grid:GR}}}
-  });
-
-  // ── Chart 6: Avg Pip by Person ──
-  var gAvgs=gNames.map(function(g){return gPips[g].length?(gPips[g].reduce(function(a,b){return a+b;},0)/gPips[g].length):0;});
-  charts.pipPerson = new Chart(document.getElementById('chartPipByPerson'),{
-    type:'bar',
-    data:{labels:gNames,datasets:[{label:'Avg Pips',data:gAvgs.map(function(v){return+v.toFixed(2);}),backgroundColor:gAvgs.map(function(v){return pipColorD(v,'EURUSD',.8);}),borderRadius:4}]},
-    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
-      scales:{x:{ticks:TK,grid:GR},y:{ticks:TK,grid:GR,title:{display:true,text:'Avg Pips',color:'#9ca3af',font:{size:10}}}}}
-  });
-
-  // ── Chart 7: Deal Type Split ──
-  var typeMap={};deals.forEach(function(d){var t=d.typeLabel||d.type||'Unknown';typeMap[t]=(typeMap[t]||0)+1;});
-  var tColors=['#3b82f6','#059669','#ea580c','#d97706','#7c3aed','#0891b2','#db2777'];
-  charts.type = new Chart(document.getElementById('chartType'),{
-    type:'doughnut',
-    data:{labels:Object.keys(typeMap),datasets:[{data:Object.values(typeMap),backgroundColor:tColors.slice(0,Object.keys(typeMap).length),borderWidth:2,borderColor:'#fff'}]},
-    options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:LEG}}
-  });
-
-  // ── Chart 7b: Avg pip per bank ──
-  var bkMap={},bkPips={},bkVol={};
-  deals.forEach(function(d){
-    var b=d.bank||'Unknown';
-    bkMap[b]=(bkMap[b]||0)+1;
-    if(!bkPips[b])bkPips[b]=[];
-    bkPips[b].push(parseFloat(d.pips)||0);
-    bkVol[b]=(bkVol[b]||0)+(parseFloat(d.amtCcy1)||0);
-  });
-  var bkNames=Object.keys(bkMap).filter(function(b){return b!=='Unknown'||bkMap[b]>0;});
-
-  // Map bank names to display labels
-  function bkLabel(id){var b=getBankById(id);return b?b.id:id;}
-  var bkLabels=bkNames.map(bkLabel);
-  var bkAvgPips=bkNames.map(function(b){
-    var arr=bkPips[b]||[];
-    return arr.length?(arr.reduce(function(a,x){return a+x;},0)/arr.length):0;
-  });
-
-  if (document.getElementById('chartPipByBank')) {
-    charts.pipBank = new Chart(document.getElementById('chartPipByBank'),{
-      type:'bar',
-      data:{labels:bkLabels,datasets:[{
-        label:'Avg Pips',
-        data:bkAvgPips.map(function(v){return+v.toFixed(2);}),
-        backgroundColor:bkAvgPips.map(function(v){return pipColorD(v,'EURUSD',.8);}),
-        borderRadius:4
-      }]},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
-        scales:{x:{ticks:TK,grid:GR},y:{ticks:TK,grid:GR,
-          title:{display:true,text:'Avg Pips',color:'#9ca3af',font:{size:10}}}},
-        animation:{onComplete:function(){
-          // Draw bank standard lines as annotations
-        }}}
-    });
-  }
-
-  if (document.getElementById('chartDealsByBank')) {
-    charts.dealsBank = new Chart(document.getElementById('chartDealsByBank'),{
-      type:'bar',
-      data:{labels:bkLabels,datasets:[{
-        label:'Deals',
-        data:bkNames.map(function(b){return bkMap[b]||0;}),
-        backgroundColor:'rgba(124,58,237,.6)',
-        borderRadius:4
-      }]},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
-        scales:{x:{ticks:TK,grid:GR},y:{ticks:TK,grid:GR,
-          title:{display:true,text:'Deal Count',color:'#9ca3af',font:{size:10}}}}}
-    });
-  }
-
-  // ── Chart 8: EUR Volume + Rate dual axis (EUR/USD only) ──
-  if (eu.length) {
-    var euVols = eu.map(function(d){return parseFloat(d.amtCcy1)||0;});
-    charts.volRate = new Chart(document.getElementById('chartVolRate'),{
-      type:'bar',
-      data:{labels:eu.map(dlbl),datasets:[
-        {label:'EUR Volume',type:'bar',data:euVols,backgroundColor:'rgba(59,130,246,.2)',borderRadius:3,yAxisID:'y'},
-        {label:'EUR/USD Rate',type:'line',data:eu.map(function(d){return parseFloat(d.bankRate)||null;}),borderColor:'#dc2626',tension:.3,pointRadius:3,borderWidth:2,yAxisID:'y2',fill:false}
-      ]},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:LEG},
-        scales:{x:{ticks:Object.assign({},TK,{maxTicksLimit:12}),grid:GR},
-          y:{position:'left',ticks:TK,grid:GR,title:{display:true,text:'EUR Volume',color:'#9ca3af',font:{size:10}}},
-          y2:{position:'right',ticks:TK,grid:{display:false},title:{display:true,text:'Rate',color:'#9ca3af',font:{size:10}}}}}
+/* chronological list -> buckets with averages / sums */
+function buildBuckets(chrono, g, multiYear){
+  var out = [];
+  if (g === 'deal'){
+    chrono.forEach(function(d){
+      var dt = dealDT(d), key = dt ? bucketKeyOf(dt, 'day') : '';
+      out.push({
+        label: dt ? labelOfKey(key, 'day', multiYear) : (d.date || ''),
+        title: (d.date || '') + (d.time ? ' ' + d.time : '') + (d.dealNo ? '  ·  ' + d.dealNo : ''),
+        deals: [d]
+      });
     });
   } else {
-    document.getElementById('chartVolRate').parentElement.parentElement.innerHTML = '<div class="chart-hdr"><div><div class="chart-title">EUR Volume + EUR/USD Rate</div></div></div><div style="padding:30px;text-align:center;color:#9ca3af;font-size:13px">No EUR/USD deals in selection</div>';
+    var map = {}, order = [];
+    chrono.forEach(function(d){
+      var dt = dealDT(d); if (!dt) return;
+      var k = bucketKeyOf(dt, g);
+      if (!map[k]){ map[k] = []; order.push(k); }
+      map[k].push(d);
+    });
+    order.sort();
+    order.forEach(function(k){ out.push({ label: labelOfKey(k, g, multiYear), title: titleOfKey(k, g), deals: map[k] }); });
   }
+  out.forEach(function(b){
+    var ds = b.deals;
+    var rates = ds.map(function(d){ var v = parseFloat(d.bankRate); return isNaN(v) ? null : v; }).filter(nn);
+    var spots = ds.map(function(d){ var v = parseFloat(d.spotRate); return isNaN(v) ? null : v; }).filter(nn);
+    var pips  = ds.map(function(d){ return parseFloat(d.pips) || 0; });
+    b.n       = ds.length;
+    b.rate    = avgOf(rates);
+    b.rateMin = rates.length ? Math.min.apply(null, rates) : null;
+    b.rateMax = rates.length ? Math.max.apply(null, rates) : null;
+    b.spot    = avgOf(spots);
+    b.pips    = avgOf(pips);
+    b.pipsMax = pips.length ? Math.max.apply(null, pips) : null;
+    b.v1      = ds.reduce(function(s,d){ return s + (parseFloat(d.amtCcy1) || 0); }, 0);
+    b.v2      = ds.reduce(function(s,d){ return s + (parseFloat(d.amtCcy2) || 0); }, 0);
+  });
+  return out;
+}
 
-  // ── Chart 9: Running Avg Pip per pair ──
-  var dsAvg = [];
-  if (eu.length) {
-    var euRunAvg=[]; var euSum=0;
-    eu.forEach(function(d,i){euSum+=parseFloat(d.pips)||0;euRunAvg.push(+(euSum/(i+1)).toFixed(3));});
-    dsAvg.push({label:'EUR/USD Avg Pips',data:euRunAvg,borderColor:'#3b82f6',tension:.3,pointRadius:2,borderWidth:2,fill:false});
-    dsAvg.push({label:'EUR/USD Policy (7)',data:Array(eu.length).fill(7),borderColor:'rgba(234,88,12,.5)',borderDash:[5,3],pointRadius:0,borderWidth:1.5,fill:false});
+/* show / hide a "no data" placeholder in place of a canvas (keeps the canvas alive) */
+function setEmpty(canvasId, show, msg){
+  var cv = document.getElementById(canvasId); if (!cv) return;
+  var wrap = cv.parentElement, ph = wrap.querySelector('.chart-empty');
+  if (show){
+    if (!ph){ ph = document.createElement('div'); ph.className = 'chart-empty'; wrap.appendChild(ph); }
+    ph.textContent = msg || 'No data in selection';
+    ph.style.display = 'flex'; cv.style.display = 'none';
+  } else {
+    if (ph) ph.style.display = 'none';
+    cv.style.display = '';
   }
-  if (za.length) {
-    var zaRunAvg=[]; var zaSum=0;
-    za.forEach(function(d,i){zaSum+=parseFloat(d.pips)||0;zaRunAvg.push(+(zaSum/(i+1)).toFixed(2));});
-    dsAvg.push({label:'USD/ZAR Avg Pips',data:zaRunAvg,borderColor:'#0d9488',tension:.3,pointRadius:2,borderWidth:2,fill:false,yAxisID:'y2'});
-    dsAvg.push({label:'USD/ZAR Policy (25)',data:Array(za.length).fill(25),borderColor:'rgba(13,148,136,.4)',borderDash:[5,3],pointRadius:0,borderWidth:1.5,fill:false,yAxisID:'y2'});
+}
+var DASH_CANVASES = ['chartRateEURUSD','chartRateUSDZAR','chartRateEURZAR','chartPipsEURUSD','chartPipsUSDZAR','chartPipsEURZAR','chartZarVol','chartGivenBy','chartPipByPerson','chartType','chartPipByBank','chartDealsByBank','chartVolRate','chartAvgPip','chartVerdict','chartByDay'];
+var DASH_TREND_CANVASES = ['chartRateEURUSD','chartRateUSDZAR','chartRateEURZAR','chartPipsEURUSD','chartPipsUSDZAR','chartPipsEURZAR','chartZarVol','chartVolRate','chartAvgPip'];
+
+function buildDashCharts(deals) {
+  Object.values(charts).forEach(function(c){c.destroy();}); charts = {};
+
+  var g  = dashGroupResolved = resolveGroupBy(deals);
+  var agg = g !== 'deal';
+
+  /* chronological order, oldest first (unparseable dates last) */
+  var chrono = deals.slice().reverse();
+  chrono = chrono.map(function(d,i){ return {d:d, i:i, t:(dealDT(d)||{getTime:function(){return Infinity;}}).getTime()}; })
+                 .sort(function(a,b){ return (a.t === b.t) ? a.i - b.i : (a.t < b.t ? -1 : 1); })
+                 .map(function(x){ return x.d; });
+  var yrs = {}; chrono.forEach(function(d){ var dt = dealDT(d); if (dt) yrs[dt.getUTCFullYear()] = 1; });
+  var multiYear = Object.keys(yrs).length > 1;
+
+  var eu  = chrono.filter(function(d){ return (d.pair||'EURUSD') === 'EURUSD'; });
+  var za  = chrono.filter(function(d){ return (d.pair||'EURUSD') === 'USDZAR'; });
+  var ez  = chrono.filter(function(d){ return (d.pair||'EURUSD') === 'EURZAR'; });
+  var euB = buildBuckets(eu, g, multiYear);
+  var zaB = buildBuckets(za, g, multiYear);
+  var ezB = buildBuckets(ez, g, multiYear);
+  document.getElementById('rowEURZAR').style.display = ez.length ? '' : 'none';
+  var allB = buildBuckets(chrono, g, multiYear);
+
+  /* ── glass theme defaults ── */
+  Chart.defaults.font.family = "'IBM Plex Sans',sans-serif";
+  Chart.defaults.color = '#475569';
+  var tt = Chart.defaults.plugins.tooltip;
+  tt.backgroundColor = 'rgba(15,23,42,.80)'; tt.titleColor = '#fff'; tt.bodyColor = '#e2e8f0';
+  tt.borderColor = 'rgba(255,255,255,.28)'; tt.borderWidth = 1; tt.cornerRadius = 10;
+  tt.padding = 10; tt.boxPadding = 4; tt.usePointStyle = true;
+  var TK  = {font:{family:"'IBM Plex Mono'",size:10},color:'#64748b'};
+  var GR  = {color:'rgba(100,116,139,.13)'};
+  var LEG = {display:true,position:'bottom',labels:{usePointStyle:true,pointStyle:'circle',font:{family:"'IBM Plex Sans'",size:11},color:'#475569',padding:12,boxWidth:8,boxHeight:8}};
+  function legTop(hide){ return {display:true,position:'top',align:'end',labels:{usePointStyle:true,pointStyle:'circle',font:{family:"'IBM Plex Sans'",size:11},color:'#475569',padding:12,boxWidth:8,boxHeight:8,
+      filter:function(item){ return !hide || hide.indexOf(item.text) < 0; }}}; }
+  function xAx(max){ return {ticks:Object.assign({},TK,{maxTicksLimit:max||10,autoSkip:true,maxRotation:0}),grid:{display:false},border:{display:false}}; }
+  function yAx(title, extra){ return Object.assign({ticks:TK,grid:GR,border:{display:false},
+      title: title ? {display:true,text:title,color:'#64748b',font:{size:10}} : undefined}, extra || {}); }
+  function ptR(n){ return n > 45 ? 0 : n > 25 ? 2 : 3.5; }
+  function gradFill(c0, c1){
+    return function(ctx){
+      var ch = ctx.chart, a = ch.chartArea; if (!a) return c0;
+      var gr = ch.ctx.createLinearGradient(0, a.top, 0, a.bottom);
+      gr.addColorStop(0, c0); gr.addColorStop(1, c1); return gr;
+    };
   }
-  var avgLbls = all.map(dlbl);
-  if (dsAvg.length) {
-    var avgScales = {x:{ticks:Object.assign({},TK,{maxTicksLimit:12}),grid:GR},y:{position:'left',ticks:TK,grid:GR,min:0,title:{display:true,text:'EUR/USD Pips',color:'#9ca3af',font:{size:10}}}};
-    if (za.length) avgScales.y2 = {position:'right',ticks:TK,grid:{display:false},min:0,title:{display:true,text:'USD/ZAR Pips',color:'#9ca3af',font:{size:10}}};
-    charts.avgPip = new Chart(document.getElementById('chartAvgPip'),{
-      type:'line',
-      data:{labels:eu.length?eu.map(dlbl):za.map(dlbl),datasets:dsAvg},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:LEG},scales:avgScales}
+  function pipBarFill(pair){
+    return function(ctx){
+      var ch = ctx.chart, a = ch.chartArea, v = +ctx.raw || 0;
+      if (!a) return pipColorD(v, pair, .85);
+      var gr = ch.ctx.createLinearGradient(0, a.top, 0, a.bottom);
+      gr.addColorStop(0, pipColorD(v, pair, .95)); gr.addColorStop(1, pipColorD(v, pair, .40)); return gr;
+    };
+  }
+  function tip(buckets, extraFn){
+    return { callbacks:{
+      title: function(items){ var b = buckets[items[0].dataIndex]; return b ? b.title : ''; },
+      afterBody: function(items){
+        var b = buckets[items[0].dataIndex]; if (!b) return [];
+        var out = []; if (agg) out.push('Deals in period: ' + b.n);
+        if (extraFn) out = out.concat(extraFn(b) || []);
+        return out;
+      }
+    }};
+  }
+  function base(buckets, extraPlugins, extraFn){
+    return {responsive:true, maintainAspectRatio:false, interaction:{mode:'index',intersect:false},
+      plugins:Object.assign({legend:{display:false}, tooltip:tip(buckets, extraFn)}, extraPlugins || {})};
+  }
+  function lbls(bs){ return bs.map(function(b){ return b.label; }); }
+  var glassBorder = 'rgba(255,255,255,.85)';
+
+  /* ── Rate over time (per pair) ── */
+  function rateChart(key, canvasId, buckets, color){
+    if (!buckets.length){ setEmpty(canvasId, true, 'No deals for this pair in selection'); return; }
+    setEmpty(canvasId, false);
+    var pr = ptR(buckets.length), ds = [];
+    if (agg){
+      ds.push({label:'High', data:buckets.map(function(b){return b.rateMax;}), borderColor:'transparent', backgroundColor:rgbaOf(color,.13), pointRadius:0, pointHoverRadius:0, fill:'+1', tension:.35, order:4});
+      ds.push({label:'Low',  data:buckets.map(function(b){return b.rateMin;}), borderColor:'transparent', backgroundColor:rgbaOf(color,.13), pointRadius:0, pointHoverRadius:0, fill:false, tension:.35, order:4});
+    }
+    ds.push({label: agg ? 'Avg Bank Rate' : 'Bank Deal Rate', data:buckets.map(function(b){return b.rate;}), borderColor:color,
+      backgroundColor: agg ? 'transparent' : gradFill(rgbaOf(color,.30), rgbaOf(color,0)), fill:!agg, tension:.35, borderWidth:2.5,
+      pointRadius:pr, pointHoverRadius:6, pointBackgroundColor:'#fff', pointBorderColor:color, pointBorderWidth:2, spanGaps:true, order:1});
+    if (buckets.some(function(b){return nn(b.spot);})){
+      ds.push({label: agg ? 'Avg Market Spot' : 'Market Spot (Bid/Ask)', data:buckets.map(function(b){return b.spot;}), borderColor:'#f59e0b', backgroundColor:'transparent',
+        tension:.35, borderWidth:1.6, borderDash:[5,4], pointRadius:Math.max(0,pr-1), pointBackgroundColor:'#f59e0b', spanGaps:true, fill:false, order:2});
+    }
+    charts[key] = new Chart(document.getElementById(canvasId), {
+      type:'line', data:{labels:lbls(buckets), datasets:ds},
+      options:Object.assign(base(buckets, {legend:legTop(['High','Low'])}), {scales:{x:xAx(), y:yAx('Rate')}})
     });
   }
+  rateChart('rateEU','chartRateEURUSD', euB, '#3b82f6');
+  rateChart('rateZA','chartRateUSDZAR', zaB, '#0d9488');
+  if (ez.length) rateChart('rateEZ','chartRateEURZAR', ezB, '#8b5cf6');
 
-  // ── Chart 10: Verdict distribution ──
-  var vMap={stellar:0,ok:0,caution:0,warn:0,bad:0};
-  deals.forEach(function(d){
-    var cls=pipClsForPair(parseFloat(d.pips),d.pair||'EURUSD');
-    if(vMap[cls]!==undefined)vMap[cls]++;
+  /* ── Pip margin per pair ── */
+  function pipsChart(key, canvasId, pair, buckets, limit){
+    if (!buckets.length){ setEmpty(canvasId, true, 'No deals for this pair in selection'); return; }
+    setEmpty(canvasId, false);
+    var ds = [{type:'bar', label: agg ? 'Avg pips' : 'Pips', data:buckets.map(function(b){return +(b.pips||0).toFixed(2);}),
+      backgroundColor:pipBarFill(pair), borderRadius:7, borderSkipped:false, maxBarThickness:38, order:2}];
+    if (agg) ds.push({type:'line', label:'Worst deal', data:buckets.map(function(b){return +(b.pipsMax||0).toFixed(2);}),
+      showLine:false, pointStyle:'triangle', pointRadius:4, pointBackgroundColor:'#dc2626', pointBorderColor:'#fff', pointBorderWidth:1, order:1});
+    ds.push({type:'line', label:'Policy limit (' + limit + ')', data:buckets.map(function(){return limit;}),
+      borderColor:'rgba(15,23,42,.45)', borderDash:[6,4], borderWidth:1.5, pointRadius:0, pointHoverRadius:0, fill:false, order:0});
+    charts[key] = new Chart(document.getElementById(canvasId), {
+      type:'bar', data:{labels:lbls(buckets), datasets:ds},
+      options:Object.assign(base(buckets, {legend:legTop()}), {scales:{x:xAx(), y:yAx('Pips', {beginAtZero:true})}})
+    });
+  }
+  pipsChart('pipsEU','chartPipsEURUSD','EURUSD', euB, 7);
+  pipsChart('pipsZA','chartPipsUSDZAR','USDZAR', zaB, 25);
+  if (ez.length) pipsChart('pipsEZ','chartPipsEURZAR','EURZAR', ezB, 25);
+
+  /* ── Counterpart charts (not time based) ── */
+  var barPair = dashPairFilter || '';      // mixed EUR/USD + USD/ZAR pips are not comparable -> neutral colour on All Pairs
+  var gMap = {}, gPips = {};
+  deals.forEach(function(d){ var k = d.givenBy || 'Unknown'; gMap[k] = (gMap[k]||0) + 1; if (!gPips[k]) gPips[k] = []; gPips[k].push(parseFloat(d.pips)||0); });
+  var gNames = Object.keys(gMap);
+  charts.givenBy = new Chart(document.getElementById('chartGivenBy'), {
+    type:'bar',
+    data:{labels:gNames, datasets:[{label:'Deals', data:gNames.map(function(k){return gMap[k];}), backgroundColor:gradFill('rgba(99,102,241,.92)','rgba(99,102,241,.35)'), borderRadius:8, borderSkipped:false, maxBarThickness:42}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{x:xAx(8), y:yAx(null,{beginAtZero:true,ticks:Object.assign({},TK,{precision:0})})}}
   });
-  charts.verdict = new Chart(document.getElementById('chartVerdict'),{
+  var gAvgs = gNames.map(function(k){ return avgOf(gPips[k]) || 0; });
+  charts.pipPerson = new Chart(document.getElementById('chartPipByPerson'), {
+    type:'bar',
+    data:{labels:gNames, datasets:[{label:'Avg Pips', data:gAvgs.map(function(v){return +v.toFixed(2);}),
+      backgroundColor: barPair ? function(ctx){ return pipBarFill(barPair)(ctx); } : gradFill('rgba(14,165,233,.92)','rgba(14,165,233,.35)'),
+      borderRadius:8, borderSkipped:false, maxBarThickness:42}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{x:xAx(8), y:yAx('Avg Pips',{beginAtZero:true})}}
+  });
+
+  var typeMap = {}; deals.forEach(function(d){ var t = d.typeLabel || d.type || 'Unknown'; typeMap[t] = (typeMap[t]||0) + 1; });
+  var tColors = ['#6366f1','#10b981','#f97316','#eab308','#a855f7','#06b6d4','#ec4899'];
+  charts.type = new Chart(document.getElementById('chartType'), {
+    type:'doughnut',
+    data:{labels:Object.keys(typeMap), datasets:[{data:Object.values(typeMap), backgroundColor:tColors.slice(0,Object.keys(typeMap).length), borderWidth:3, borderColor:glassBorder, hoverOffset:8}]},
+    options:{responsive:true, maintainAspectRatio:false, cutout:'62%', plugins:{legend:LEG}}
+  });
+
+  /* ── Bank charts ── */
+  var bkMap = {}, bkPips = {};
+  deals.forEach(function(d){ var b = d.bank || 'Unknown'; bkMap[b] = (bkMap[b]||0) + 1; if (!bkPips[b]) bkPips[b] = []; bkPips[b].push(parseFloat(d.pips)||0); });
+  var bkNames  = Object.keys(bkMap);
+  function bkLabel(id){ var b = getBankById(id); return b ? b.id : id; }
+  var bkLabels = bkNames.map(bkLabel);
+  var bkAvgPips = bkNames.map(function(b){ return avgOf(bkPips[b]) || 0; });
+  charts.pipBank = new Chart(document.getElementById('chartPipByBank'), {
+    type:'bar',
+    data:{labels:bkLabels, datasets:[{label:'Avg Pips', data:bkAvgPips.map(function(v){return +v.toFixed(2);}),
+      backgroundColor: barPair ? function(ctx){ return pipBarFill(barPair)(ctx); } : gradFill('rgba(14,165,233,.92)','rgba(14,165,233,.35)'),
+      borderRadius:8, borderSkipped:false, maxBarThickness:46}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{x:xAx(10), y:yAx('Avg Pips',{beginAtZero:true})}}
+  });
+  charts.dealsBank = new Chart(document.getElementById('chartDealsByBank'), {
+    type:'bar',
+    data:{labels:bkLabels, datasets:[{label:'Deals', data:bkNames.map(function(b){return bkMap[b]||0;}), backgroundColor:gradFill('rgba(168,85,247,.92)','rgba(168,85,247,.35)'), borderRadius:8, borderSkipped:false, maxBarThickness:46}]},
+    options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{x:xAx(10), y:yAx('Deal Count',{beginAtZero:true,ticks:Object.assign({},TK,{precision:0})})}}
+  });
+
+  /* ── EUR volume + rate (dual axis) ── */
+  if (euB.length){
+    setEmpty('chartVolRate', false);
+    charts.volRate = new Chart(document.getElementById('chartVolRate'), {
+      type:'bar',
+      data:{labels:lbls(euB), datasets:[
+        {label: agg ? 'EUR Volume (sum)' : 'EUR Volume', type:'bar', data:euB.map(function(b){return b.v1;}), backgroundColor:gradFill('rgba(59,130,246,.75)','rgba(59,130,246,.15)'), borderRadius:7, borderSkipped:false, maxBarThickness:38, yAxisID:'y', order:2},
+        {label: agg ? 'Avg EUR/USD Rate' : 'EUR/USD Rate', type:'line', data:euB.map(function(b){return b.rate;}), borderColor:'#ef4444', tension:.35, pointRadius:ptR(euB.length), pointBackgroundColor:'#fff', pointBorderColor:'#ef4444', pointBorderWidth:2, borderWidth:2.2, yAxisID:'y2', fill:false, spanGaps:true, order:1}
+      ]},
+      options:Object.assign(base(euB, {legend:LEG}), {scales:{x:xAx(12), y:yAx('EUR Volume',{position:'left',beginAtZero:true}),
+        y2:{position:'right',ticks:TK,grid:{display:false},border:{display:false},title:{display:true,text:'Rate',color:'#64748b',font:{size:10}}}}})
+    });
+  } else {
+    setEmpty('chartVolRate', true, 'No EUR/USD deals in selection');
+  }
+
+  /* ── Running average pip margin (shared time axis so both pairs line up) ── */
+  function runSeries(pair){
+    var s = 0, c = 0;
+    return allB.map(function(b){
+      b.deals.forEach(function(d){ if ((d.pair||'EURUSD') === pair){ s += parseFloat(d.pips)||0; c++; } });
+      return c ? +(s / c).toFixed(2) : null;
+    });
+  }
+  var dsAvg = [], hasEU = eu.length > 0, hasZA = za.length > 0, hasEZ = ez.length > 0;
+  var zaAxis = hasEU ? 'y2' : 'y';
+  if (hasEU){
+    dsAvg.push({label:'EUR/USD Avg Pips', data:runSeries('EURUSD'), borderColor:'#3b82f6', backgroundColor:gradFill('rgba(59,130,246,.22)','rgba(59,130,246,0)'), fill:true, tension:.35, pointRadius:0, pointHoverRadius:5, borderWidth:2.5, spanGaps:true});
+    dsAvg.push({label:'EUR/USD Policy (7)', data:allB.map(function(){return 7;}), borderColor:'rgba(234,88,12,.55)', borderDash:[6,4], pointRadius:0, pointHoverRadius:0, borderWidth:1.5, fill:false});
+  }
+  if (hasZA){
+    dsAvg.push({label:'USD/ZAR Avg Pips', data:runSeries('USDZAR'), borderColor:'#0d9488', tension:.35, pointRadius:0, pointHoverRadius:5, borderWidth:2.5, fill:false, yAxisID:zaAxis, spanGaps:true});
+    dsAvg.push({label:'USD/ZAR Policy (25)', data:allB.map(function(){return 25;}), borderColor:'rgba(13,148,136,.5)', borderDash:[6,4], pointRadius:0, pointHoverRadius:0, borderWidth:1.5, fill:false, yAxisID:zaAxis});
+  }
+  if (hasEZ){
+    dsAvg.push({label:'EUR/ZAR Avg Pips', data:runSeries('EURZAR'), borderColor:'#8b5cf6', tension:.35, pointRadius:0, pointHoverRadius:5, borderWidth:2.5, fill:false, yAxisID:zaAxis, spanGaps:true});
+    if (!hasZA) dsAvg.push({label:'ZAR Policy (25)', data:allB.map(function(){return 25;}), borderColor:'rgba(139,92,246,.5)', borderDash:[6,4], pointRadius:0, pointHoverRadius:0, borderWidth:1.5, fill:false, yAxisID:zaAxis});
+  }
+  if (dsAvg.length){
+    setEmpty('chartAvgPip', false);
+    var avgScales = {x:xAx(12), y:yAx(hasEU ? 'EUR/USD Pips' : 'ZAR-pair Pips', {position:'left', min:0})};
+    if (hasEU && (hasZA || hasEZ)) avgScales.y2 = {position:'right',ticks:TK,grid:{display:false},border:{display:false},min:0,title:{display:true,text:'USD/ZAR Pips',color:'#64748b',font:{size:10}}};
+    charts.avgPip = new Chart(document.getElementById('chartAvgPip'), {
+      type:'line', data:{labels:lbls(allB), datasets:dsAvg},
+      options:Object.assign(base(allB, {legend:LEG}), {scales:avgScales})
+    });
+  } else {
+    setEmpty('chartAvgPip', true);
+  }
+
+  /* ── ZAR volume over time: ZAR bought vs sold (USD/ZAR + EUR/ZAR) ── */
+  var zarDeals = chrono.filter(function(d){ var pp = d.pair||'EURUSD'; return pp === 'USDZAR' || pp === 'EURZAR'; });
+  var cardZ = document.getElementById('cardZarVol');
+  if (cardZ) cardZ.style.display = zarDeals.length ? '' : 'none';
+  if (zarDeals.length){
+    setEmpty('chartZarVol', false);
+    function zarBought(d){
+      var tl = (d.typeLabel||'').toUpperCase();                    // label is the reliable source, e.g. "SELL USD / BUY ZAR"
+      if (tl.indexOf('BUY ZAR') >= 0) return true;
+      if (tl.indexOf('SELL ZAR') >= 0) return false;
+      var t = d.type||''; return !(t === 'SELL_ZAR' || t === 'BUY_USD' || t === 'BUY_EUR');
+    }
+    var zB = buildBuckets(zarDeals, g, multiYear);
+    zB.forEach(function(b){
+      b.zb = 0; b.zs = 0; b.zUSD = 0; b.zEUR = 0;
+      b.deals.forEach(function(d){
+        var amt = parseFloat(d.amtCcy2)||0;                          // ZAR is ccy2 on both ZAR pairs
+        if (zarBought(d)) b.zb += amt; else b.zs += amt;
+        if ((d.pair||'') === 'EURZAR') b.zEUR += amt; else b.zUSD += amt;
+      });
+    });
+    function zTick(v){ return (v < 0 ? '-' : '') + fmtK(Math.abs(v)); }
+    charts.zarVol = new Chart(document.getElementById('chartZarVol'), {
+      type:'bar',
+      data:{labels:lbls(zB), datasets:[
+        {label:'ZAR Bought', type:'bar', data:zB.map(function(b){return b.zb;}), backgroundColor:gradFill('rgba(16,185,129,.88)','rgba(16,185,129,.30)'), borderRadius:7, borderSkipped:false, maxBarThickness:40, stack:'z', order:2},
+        {label:'ZAR Sold',   type:'bar', data:zB.map(function(b){return b.zs;}), backgroundColor:gradFill('rgba(244,63,94,.85)','rgba(244,63,94,.28)'), borderRadius:7, borderSkipped:false, maxBarThickness:40, stack:'z', order:2},
+        {label:'Net ZAR bought', type:'line', data:zB.map(function(b){return b.zb - b.zs;}), borderColor:'#4f46e5', backgroundColor:'#4f46e5', tension:.35, borderWidth:2.2, pointRadius:ptR(zB.length), pointBackgroundColor:'#fff', pointBorderColor:'#4f46e5', pointBorderWidth:2, order:1}
+      ]},
+      options:Object.assign(base(zB, {legend:LEG, tooltip:Object.assign(tip(zB, function(b){
+          return ['USD/ZAR: ZAR ' + fmtN(Math.round(b.zUSD)), 'EUR/ZAR: ZAR ' + fmtN(Math.round(b.zEUR))]; }), {callbacks:Object.assign(tip(zB).callbacks, {
+            label:function(ctx){ return ctx.dataset.label + ': ZAR ' + fmtN(Math.round(ctx.raw)); },
+            afterBody:function(items){ var b = zB[items[0].dataIndex]; if (!b) return [];
+              var o = []; if (agg) o.push('Deals in period: ' + b.n);
+              o.push('USD/ZAR: ZAR ' + fmtN(Math.round(b.zUSD)), 'EUR/ZAR: ZAR ' + fmtN(Math.round(b.zEUR))); return o; } })})}),
+        {scales:{x:Object.assign(xAx(12), {stacked:true}), y:yAx('ZAR', {stacked:true, ticks:Object.assign({}, TK, {callback:zTick})})}})
+    });
+  } else {
+    setEmpty('chartZarVol', true, 'No ZAR deals in selection');
+  }
+
+  /* ── Verdict distribution ── */
+  var vMap = {stellar:0, ok:0, caution:0, warn:0, bad:0};
+  deals.forEach(function(d){ var cls = pipClsForPair(parseFloat(d.pips), d.pair||'EURUSD'); if (vMap[cls] !== undefined) vMap[cls]++; });
+  charts.verdict = new Chart(document.getElementById('chartVerdict'), {
     type:'doughnut',
     data:{labels:['Favourable','Satisfactory','Concerning','High Margin','Red Flag'],
-      datasets:[{data:[vMap.stellar,vMap.ok,vMap.caution,vMap.warn,vMap.bad],backgroundColor:['#16a34a','#059669','#ea580c','#d97706','#dc2626'],borderWidth:2,borderColor:'#fff'}]},
-    options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:LEG}}
+      datasets:[{data:[vMap.stellar,vMap.ok,vMap.caution,vMap.warn,vMap.bad], backgroundColor:['#22c55e','#10b981','#f97316','#eab308','#ef4444'], borderWidth:3, borderColor:glassBorder, hoverOffset:8}]},
+    options:{responsive:true, maintainAspectRatio:false, cutout:'62%', plugins:{legend:LEG}}
   });
 
-  // ── Chart 11: Deals by day of week ──
-  var days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-  var dayCnt=[0,0,0,0,0,0,0]; var dayPips=[[],[],[],[],[],[],[]];
-  deals.forEach(function(d){
-    var dt=parseDate(d.date); if(!dt) return;
-    var dow=(dt.getDay()+6)%7; // Mon=0
-    dayCnt[dow]++; dayPips[dow].push(parseFloat(d.pips)||0);
-  });
-  var dayAvgPips=dayPips.map(function(arr){return arr.length?(arr.reduce(function(a,b){return a+b;},0)/arr.length):0;});
-  charts.byDay = new Chart(document.getElementById('chartByDay'),{
+  /* ── Deals by day of week ── */
+  var days = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  var dayCnt = [0,0,0,0,0,0,0], dayPips = [[],[],[],[],[],[],[]];
+  deals.forEach(function(d){ var dt = dealDT(d); if (!dt) return; var dow = (dt.getUTCDay() + 6) % 7; dayCnt[dow]++; dayPips[dow].push(parseFloat(d.pips)||0); });
+  var dayAvgPips = dayPips.map(function(arr){ return avgOf(arr) || 0; });
+  charts.byDay = new Chart(document.getElementById('chartByDay'), {
     type:'bar',
-    data:{labels:days,datasets:[
-      {label:'Deal Count',data:dayCnt,backgroundColor:'rgba(59,130,246,.6)',borderRadius:3,yAxisID:'y'},
-      {label:'Avg Pips',type:'line',data:dayAvgPips.map(function(v){return+v.toFixed(2);}),borderColor:'#dc2626',tension:.3,pointRadius:4,borderWidth:2,yAxisID:'y2',fill:false}
+    data:{labels:days, datasets:[
+      {label:'Deal Count', data:dayCnt, backgroundColor:gradFill('rgba(99,102,241,.85)','rgba(99,102,241,.2)'), borderRadius:8, borderSkipped:false, maxBarThickness:40, yAxisID:'y', order:2},
+      {label:'Avg Pips', type:'line', data:dayAvgPips.map(function(v){return +v.toFixed(2);}), borderColor:'#ef4444', tension:.35, pointRadius:4, pointBackgroundColor:'#fff', pointBorderColor:'#ef4444', pointBorderWidth:2, borderWidth:2.2, yAxisID:'y2', fill:false, order:1}
     ]},
-    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:LEG},
-      scales:{x:{ticks:TK,grid:GR},
-        y:{position:'left',ticks:TK,grid:GR,title:{display:true,text:'Deals',color:'#9ca3af',font:{size:10}}},
-        y2:{position:'right',ticks:TK,grid:{display:false},title:{display:true,text:'Avg Pips',color:'#9ca3af',font:{size:10}}}}}
+    options:{responsive:true, maintainAspectRatio:false, interaction:{mode:'index',intersect:false}, plugins:{legend:LEG},
+      scales:{x:xAx(7), y:yAx('Deals',{position:'left',beginAtZero:true,ticks:Object.assign({},TK,{precision:0})}),
+        y2:{position:'right',ticks:TK,grid:{display:false},border:{display:false},title:{display:true,text:'Avg Pips',color:'#64748b',font:{size:10}}}}}
+  });
+
+  /* ── tag the time-based charts with the grouping in use ── */
+  DASH_TREND_CANVASES.forEach(function(id){
+    var cv = document.getElementById(id); if (!cv) return;
+    var card = cv.closest('.chart-card'); if (!card) return;
+    var hdr = card.querySelector('.chart-hdr'); if (!hdr) return;
+    var tag = hdr.querySelector('.gb-tag');
+    if (!tag){ tag = document.createElement('span'); tag.className = 'gb-tag'; hdr.appendChild(tag); }
+    tag.textContent = (id === 'chartZarVol') ? GB_TAG[g].replace(' avg',' total') : GB_TAG[g];
   });
 }
 
@@ -3080,47 +3426,107 @@ function renderBestWorst(deals) {
 
 
 /* ═══ DASHBOARD TABLE ═══ */
-function renderDashTable() {
-  var typeF=(document.getElementById('ftType').value||'').toLowerCase();
-  var verdictF=document.getElementById('ftVerdict').value;
-  var pairF=(document.getElementById('ftPair').value||'').toUpperCase();
-  var search=(document.getElementById('fsSearch').value||'').toLowerCase();
-  var filtered=dealHistory.filter(function(d){
-    var t=(d.typeLabel||'').toLowerCase();
-    return(!typeF||t.includes(typeF))&&(!verdictF||d.pipCls===verdictF)&&(!pairF||(d.pair||'EURUSD')===pairF)&&(!search||((d.dealNo||'').toLowerCase().includes(search)||(d.givenBy||'').toLowerCase().includes(search)));
+var dashTableLimit = 50;
+
+function populateTypeFilter() {
+  var sel = document.getElementById('ftType'); if (!sel) return;
+  var cur = sel.value, seen = {}, h = '<option value="">All Deal Types</option>';
+  Object.keys(PAIR_CONFIG).forEach(function(p){
+    var dl = PAIR_CONFIG[p].dealLabels;
+    Object.keys(dl).forEach(function(k){ var l = dl[k]; if (!seen[l]){ seen[l] = 1; h += '<option>' + l + '</option>'; } });
   });
-  filtered.sort(function(a,b){var va=a[dashSortKey]||'';var vb=b[dashSortKey]||'';var na=parseFloat(va);var nb=parseFloat(vb);if(!isNaN(na)&&!isNaN(nb))return dashSortAsc?na-nb:nb-na;return dashSortAsc?va.localeCompare(vb):vb.localeCompare(va);});
-  document.getElementById('filterCount').textContent='Showing '+filtered.length+' of '+dealHistory.length+' deals';
-  document.getElementById('dashTableFooter').textContent=filtered.length+' deals matching filters';
-  var tbody=document.getElementById('dashTableBody');
-  if (!filtered.length){tbody.innerHTML='<tr><td colspan="14"><div class="tbl-empty">No deals match current filters.</div></td></tr>';return;}
-  var tc=function(t){var tl=(t||'').toLowerCase();return(tl.includes('sell eur')||tl.includes('buy usd')||tl.includes('sell usd/buy z'))?'sell':'buy';};
-  var vl={stellar:'Impressive',ok:'Satisfactory',caution:'Concerning',warn:'High Margin',bad:'Red Flag'};
-  tbody.innerHTML=filtered.map(function(d,i){
-    var p=parseFloat(d.pips)||0;
-    return '<tr>'
-      +'<td class="dim">'+(i+1)+'</td>'
-      +'<td class="dim" style="white-space:nowrap">'+(d.date||'').slice(0,10)+' '+(d.time||'')+'</td>'
-      +'<td class="dim">'+(d.pair||'EURUSD')+'</td>'
-      +'<td class="dim" style="font-weight:700;color:var(--accent);font-size:12px;font-family:IBM Plex Mono,monospace">'+(d.bank||'—')+'</td>'
-      +'<td><span class="badge '+tc(d.typeLabel)+'">'+(d.typeLabel||'\u2014')+'</span></td>'
-      +'<td class="r">'+(d.bankRate||'\u2014')+'</td>'
-      +'<td class="r dim">'+(d.spotRate||'\u2014')+'</td>'
-      +'<td class="r">'+Number(d.amtCcy1||0).toLocaleString('en-US')+' '+(d.ccy1||'EUR')+'</td>'
-      +'<td class="r">'+Number(d.amtCcy2||0).toLocaleString('en-US')+' '+(d.ccy2||'USD')+'</td>'
-      +'<td class="r" style="color:'+pipColorD(p,1)+'">'+p.toFixed(2)+'</td>'
-      +'<td><span class="badge '+(d.pipCls||'ok')+'">'+(vl[d.pipCls]||d.pipCls||'\u2014')+'</span></td>'
-      +'<td class="dim">'+(d.dealNo||'\u2014')+'</td>'
-      +'<td class="dim">'+(d.valueDate||'\u2014')+'</td>'
-      +'<td class="dim">'+(d.givenBy||'\u2014')+'</td>'
-      +'<td style="white-space:nowrap">'
-      +'<button class="act-btn edit-btn" onclick="openEditModal('+d.id+')">&#9998; Edit</button>'
-      +'<button class="act-btn del-btn" onclick="deleteRecord('+d.id+')">&#128465; Del</button>'
-      +'</td></tr>';
-  }).join('');
+  sel.innerHTML = h; sel.value = cur;
 }
 
-function sortDashTable(key){if(dashSortKey===key)dashSortAsc=!dashSortAsc;else{dashSortKey=key;dashSortAsc=false;}renderDashTable();}
+/* sort value per column: real dates (not text), numbers as numbers */
+function dashSortVal(d, key) {
+  if (key === 'date') {
+    var t = dealDT(d), m = (d.time || '').match(/(\d+):(\d+)/);
+    return (t ? t.getTime() : 0) + (m ? (parseInt(m[1],10)*60 + parseInt(m[2],10)) * 60000 : 0);
+  }
+  if (key === 'valueDate') { var v = parseDate(d.valueDate); return (v && !isNaN(v.getTime())) ? v.getTime() : 0; }
+  if (key === 'pipCls') return parseFloat(d.pips) || 0;
+  if (key === 'bankRate' || key === 'spotRate' || key === 'amtCcy1' || key === 'amtCcy2' || key === 'pips') return parseFloat(d[key]) || 0;
+  return String(d[key] || '').toLowerCase();
+}
+
+function renderDashTable() {
+  var typeF = (document.getElementById('ftType').value || '').toLowerCase();
+  var verdictF = document.getElementById('ftVerdict').value;
+  var pairF = (document.getElementById('ftPair').value || '').toUpperCase();
+  var search = (document.getElementById('fsSearch').value || '').toLowerCase();
+  var baseDeals = getFilteredDeals();
+  var filtered = baseDeals.filter(function(d){
+    var t = (d.typeLabel || '').toLowerCase(), pr = d.pair || 'EURUSD';
+    var cls = pipClsForPair(parseFloat(d.pips) || 0, pr);
+    return (!typeF || t.indexOf(typeF) >= 0) && (!verdictF || cls === verdictF) && (!pairF || pr === pairF)
+      && (!search || (String(d.dealNo || '').toLowerCase().indexOf(search) >= 0 || String(d.givenBy || '').toLowerCase().indexOf(search) >= 0 || String(d.bank || '').toLowerCase().indexOf(search) >= 0));
+  });
+  var dir = dashSortAsc ? 1 : -1;
+  filtered.sort(function(a, b){
+    var va = dashSortVal(a, dashSortKey), vb = dashSortVal(b, dashSortKey), c;
+    if (typeof va === 'number') c = va - vb; else c = String(va).localeCompare(String(vb));
+    if (c === 0) c = (a.id || 0) - (b.id || 0);
+    return c * dir;
+  });
+  document.getElementById('filterCount').textContent = 'Showing ' + Math.min(filtered.length, dashTableLimit) + ' of ' + filtered.length + ' deals (' + baseDeals.length + ' in selected period/bank)';
+
+  /* footer: gross volume per currency + average pips per pair + paging */
+  var tot = {}, pairAgg = {};
+  filtered.forEach(function(d){
+    var pr = d.pair || 'EURUSD', cf = PAIR_CONFIG[pr] || PAIR_CONFIG.EURUSD;
+    var c1 = d.ccy1 || cf.ccy1, c2 = d.ccy2 || cf.ccy2;
+    tot[c1] = (tot[c1] || 0) + (parseFloat(d.amtCcy1) || 0);
+    tot[c2] = (tot[c2] || 0) + (parseFloat(d.amtCcy2) || 0);
+    if (!pairAgg[pr]) pairAgg[pr] = {n:0, p:0};
+    pairAgg[pr].n++; pairAgg[pr].p += parseFloat(d.pips) || 0;
+  });
+  var totTxt = ['EUR','USD','ZAR'].filter(function(c){ return tot[c]; }).map(function(c){ return c + ' ' + fmtK(tot[c]); }).join(' · ');
+  var avgTxt = Object.keys(pairAgg).map(function(p){ return (PAIR_CONFIG[p] ? PAIR_CONFIG[p].label : p) + ' ' + (pairAgg[p].p / pairAgg[p].n).toFixed(2); }).join(' · ');
+  var foot = document.getElementById('dashTableFooter');
+  var more = '';
+  if (filtered.length > dashTableLimit) {
+    more = ' <button class="act-btn" onclick="dashTableMore(50)">Show 50 more</button> <button class="act-btn" onclick="dashTableMore(1e9)">Show all ' + filtered.length + '</button>';
+  }
+  foot.innerHTML = '<b>' + filtered.length + '</b> deals matching filters'
+    + (totTxt ? ' &nbsp;·&nbsp; Gross volume: ' + totTxt : '')
+    + (avgTxt ? ' &nbsp;·&nbsp; Avg pips: ' + avgTxt : '') + more;
+
+  var tbody = document.getElementById('dashTableBody');
+  if (!filtered.length){ tbody.innerHTML = '<tr><td colspan="15"><div class="tbl-empty">No deals match current filters.</div></td></tr>'; return; }
+  var tc = function(t){
+    var tl = (t || '').toLowerCase();
+    if (tl.indexOf('eur') >= 0 && tl.indexOf('zar') >= 0) return tl.indexOf('sell') === 0 ? 'sell' : 'buy';
+    return (tl.includes('sell eur') || tl.includes('buy usd') || tl.includes('sell usd/buy z')) ? 'sell' : 'buy';
+  };
+  var vl = {stellar:'Favourable', ok:'Satisfactory', caution:'Concerning', warn:'High Margin', bad:'Red Flag'};
+  tbody.innerHTML = filtered.slice(0, dashTableLimit).map(function(d, i){
+    var pr = d.pair || 'EURUSD', cf = PAIR_CONFIG[pr] || PAIR_CONFIG.EURUSD;
+    var p = parseFloat(d.pips) || 0, cls = pipClsForPair(p, pr);
+    return '<tr>'
+      + '<td class="dim">' + (i + 1) + '</td>'
+      + '<td class="dim" style="white-space:nowrap">' + (d.date || '').slice(0, 10) + ' ' + (d.time || '') + '</td>'
+      + '<td class="dim" style="white-space:nowrap">' + cf.label + '</td>'
+      + '<td class="dim" style="font-weight:700;color:var(--accent);font-size:12px;font-family:IBM Plex Mono,monospace">' + (d.bank || '—') + '</td>'
+      + '<td><span class="badge ' + tc(d.typeLabel) + '">' + (d.typeLabel || '—') + '</span></td>'
+      + '<td class="r">' + (d.bankRate || '—') + '</td>'
+      + '<td class="r dim">' + (d.spotRate || '—') + '</td>'
+      + '<td class="r">' + Number(d.amtCcy1 || 0).toLocaleString('en-US') + ' ' + (d.ccy1 || cf.ccy1) + '</td>'
+      + '<td class="r">' + Number(d.amtCcy2 || 0).toLocaleString('en-US') + ' ' + (d.ccy2 || cf.ccy2) + '</td>'
+      + '<td class="r" style="color:' + pipColorD(p, pr, 1) + '">' + p.toFixed(2) + '</td>'
+      + '<td><span class="badge ' + cls + '">' + vl[cls] + '</span></td>'
+      + '<td class="dim">' + (d.dealNo || '—') + '</td>'
+      + '<td class="dim">' + (d.valueDate || '—') + '</td>'
+      + '<td class="dim">' + (d.givenBy || '—') + '</td>'
+      + '<td style="white-space:nowrap">'
+      + '<button class="act-btn edit-btn" onclick="openEditModal(' + d.id + ')">&#9998; Edit</button>'
+      + '<button class="act-btn del-btn" onclick="deleteRecord(' + d.id + ')">&#128465; Del</button>'
+      + '</td></tr>';
+  }).join('');
+}
+function dashTableMore(n) { dashTableLimit = (n >= 1e9) ? 1e9 : dashTableLimit + n; renderDashTable(); }
+
+function sortDashTable(key){if(dashSortKey===key)dashSortAsc=!dashSortAsc;else{dashSortKey=key;dashSortAsc=false;}dashTableLimit=50;renderDashTable();}
 
 /* ═══ HELP MODAL ═══ */
 function openHelp(){document.getElementById('helpModal').classList.add('open');document.body.style.overflow='hidden';}
@@ -3130,11 +3536,11 @@ function showHelpTab(id,btn){document.querySelectorAll('.help-section').forEach(
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeHelp();closeEditModal();}});
 
 /* ═══ LIVE INDICATIVE RATES ═══ */
-var lrcRates = { EURUSD: null, USDZAR: null };
-var lrcPrevRates = { EURUSD: null, USDZAR: null };
+var lrcRates = { EURUSD: null, USDZAR: null, EURZAR: null };
+var lrcPrevRates = { EURUSD: null, USDZAR: null, EURZAR: null };
 var lrcRefreshTimer = null;
-var LRC_SPREAD = { EURUSD: 0.00020, USDZAR: 0.05 };
-var LRC_DEC    = { EURUSD: 5, USDZAR: 4 };
+var LRC_SPREAD = { EURUSD: 0.00020, USDZAR: 0.05, EURZAR: 0.08 };
+var LRC_DEC    = { EURUSD: 5, USDZAR: 4, EURZAR: 4 };
 
 async function fetchLiveRates() {
   setLrcStatus('loading', 'Fetching live rates...');
@@ -3172,8 +3578,10 @@ async function fetchLiveRates() {
   if (result) {
     lrcPrevRates.EURUSD = lrcRates.EURUSD;
     lrcPrevRates.USDZAR = lrcRates.USDZAR;
+    lrcPrevRates.EURZAR = lrcRates.EURZAR;
     lrcRates.EURUSD = result.eurusd;
     lrcRates.USDZAR = result.usdzar;
+    lrcRates.EURZAR = (result.eurusd && result.usdzar) ? parseFloat((result.eurusd * result.usdzar).toFixed(4)) : null;   // cross rate
     renderLrcRates(result.source, result.indicative);
     var freshness = result.indicative ? '⚠️ Daily (ECB close)' : '● Live';
     setLrcStatus('live', freshness + ' — ' + new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit'}));
@@ -3304,6 +3712,7 @@ function fetchViaFrankfurter() {
 function renderLrcRates(source) {
   renderOnePair('EURUSD', lrcRates.EURUSD, lrcPrevRates.EURUSD, 5);
   renderOnePair('USDZAR', lrcRates.USDZAR, lrcPrevRates.USDZAR, 4);
+  renderOnePair('EURZAR', lrcRates.EURZAR, lrcPrevRates.EURZAR, 4);
   document.getElementById('lrcSourceTxt').textContent = source || 'Twelve Data';
   document.getElementById('lrcTimeTxt').textContent = 'Updated ' + new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
 }
@@ -3351,7 +3760,7 @@ function renderOnePair(pair, rate, prev, dec) {
 }
 
 function showLrcError() {
-  ['EURUSD','USDZAR'].forEach(function(pair) {
+  ['EURUSD','USDZAR','EURZAR'].forEach(function(pair) {
     var el = document.getElementById('lrcRate' + pair);
     if (el) el.innerHTML = '<span style="color:var(--text3);font-size:13px">Unavailable</span>';
     var bid = document.getElementById('lrcBid' + pair);
@@ -3364,7 +3773,7 @@ function showLrcError() {
 }
 
 function showLrcNoKey() {
-  ['EURUSD','USDZAR'].forEach(function(pair) {
+  ['EURUSD','USDZAR','EURZAR'].forEach(function(pair) {
     var el = document.getElementById('lrcRate' + pair);
     if (el) el.innerHTML = '<span style="color:var(--text3);font-size:13px;font-family:IBM Plex Sans,sans-serif">No API key</span>';
     var bid = document.getElementById('lrcBid' + pair);
@@ -3411,13 +3820,15 @@ function copyRateToField(pair) {
 
     lrcPrevRates.EURUSD = lrcRates.EURUSD;
     lrcPrevRates.USDZAR = lrcRates.USDZAR;
+    lrcPrevRates.EURZAR = lrcRates.EURZAR;
     lrcRates.EURUSD = result.eurusd;
     lrcRates.USDZAR = result.usdzar;
+    lrcRates.EURZAR = (result.eurusd && result.usdzar) ? parseFloat((result.eurusd * result.usdzar).toFixed(4)) : null;   // cross rate
     renderLrcRates(result.source);
     setLrcStatus('live', '● Live — ' + new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit'}));
 
     // Auto-log this rate into the version tracker (same as clicking Add Rate)
-    var midRate = pair === 'EURUSD' ? result.eurusd : result.usdzar;
+    var midRate = pair === 'EURUSD' ? result.eurusd : (pair === 'EURZAR' ? ((result.eurusd && result.usdzar) ? parseFloat((result.eurusd * result.usdzar).toFixed(4)) : null) : result.usdzar);
     var cfg2 = PAIR_CONFIG[pair];
     if (!midRate || !cfg2) {
       showToast('⚠ ' + pair + ' rate not available');
@@ -3482,8 +3893,8 @@ function getBankPipHint(pips, pair) {
   if (!bankId) return null;
   var bank = getBankById(bankId);
   if (!bank) return null;
-  var min = pair === 'USDZAR' ? bank.stdZARmin : bank.stdEUmin;
-  var max = pair === 'USDZAR' ? bank.stdZARmax : bank.stdEUmax;
+  var min = isZarScale(pair) ? bank.stdZARmin : bank.stdEUmin;
+  var max = isZarScale(pair) ? bank.stdZARmax : bank.stdEUmax;
   var p = parseFloat(pips);
   if (isNaN(p)) return null;
   var verdict, cls;
@@ -3741,12 +4152,7 @@ function openEmailPreview(id) {
   var pair = d.pair || 'EURUSD';
   var cfg2 = PAIR_CONFIG[pair] || PAIR_CONFIG.EURUSD;
   var pv = parseFloat(d.pips)||0;
-  var pipCls2;
-  if (pair==='USDZAR') {
-    pipCls2 = pv<20?'stellar':pv<=25?'ok':pv<=30?'caution':pv<=35?'warn':'bad';
-  } else {
-    pipCls2 = pv<5?'stellar':pv<=7?'ok':pv<=8?'caution':pv<=9?'warn':'bad';
-  }
+  var pipCls2 = pipClsForPair(pv, pair);
   var subject = 'Forex Deal Confirmation – '+typeLabel+' – '+(d.valueDate||'—')+' – Deal No. '+(d.dealNo||'—');
   var params = {
     typeLabel:   typeLabel,
